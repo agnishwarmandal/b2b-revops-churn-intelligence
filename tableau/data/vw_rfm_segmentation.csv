@@ -1,0 +1,332 @@
+account_id,account_name,segment,industry,region,active_arr_usd,recency_metric,frequency_metric,monetary_metric,r_score,f_score,m_score,rfm_composite_score,rfm_segment,arr_percentile
+ACC-0313,Solstice Fulfillment Inc.,Enterprise,E-Commerce,Europe,328534.2,75.22,3.72,328534.2,5,2,5,4.0,At-Risk High-Value,100.0
+ACC-0077,Beacon Port Corp.,Enterprise,E-Commerce,APAC,323039.4,68.88,4.69,323039.4,4,5,5,4.67,Champions,99.7
+ACC-0168,Cinder Analytics Inc.,Enterprise,E-Commerce,North America,322190.52,69.89,4.7,322190.52,4,5,5,4.67,Champions,99.39
+ACC-0303,Apex Cloud Inc.,Enterprise,SaaS,North America,316972.8,59.63,3.45,316972.8,2,1,5,2.67,At-Risk High-Value,99.09
+ACC-0325,Quantum Logistics Group,Enterprise,Manufacturing,Europe,302383.08,11.28,1.96,302383.08,1,1,5,2.33,At-Risk High-Value,98.79
+ACC-0132,Cobalt Freightline Inc.,Enterprise,E-Commerce,APAC,274134.12,72.06,3.55,274134.12,4,2,5,3.67,At-Risk High-Value,98.48
+ACC-0125,Crest Freight Inc.,Enterprise,Manufacturing,North America,268537.08,22.59,1.43,268537.08,1,1,5,2.33,At-Risk High-Value,98.18
+ACC-0415,Helios Ventures Ltd.,Enterprise,Logistics & EXIM,North America,267318.36,67.43,5.05,267318.36,3,5,5,4.33,Loyal,97.88
+ACC-0204,Harbor Global Inc.,Enterprise,SaaS,Europe,261686.16,66.24,4.14,261686.16,3,3,5,3.67,Loyal,97.58
+ACC-0481,Anchor Port Group,Enterprise,Manufacturing,APAC,260923.68,68.77,3.8,260923.68,3,2,5,3.33,At-Risk High-Value,97.27
+ACC-0373,Apex Trade Inc.,Enterprise,Manufacturing,APAC,253879.92,44.59,3.62,253879.92,1,2,5,2.67,At-Risk High-Value,96.97
+ACC-0258,Ironclad Industries Ltd.,Enterprise,SaaS,APAC,252971.28,71.36,3.92,252971.28,4,2,5,3.67,At-Risk High-Value,96.67
+ACC-0412,Anchor Industries Group,Enterprise,Wholesale,North America,250073.4,79.59,4.16,250073.4,5,3,5,4.33,Loyal,96.36
+ACC-0405,Boreal Trade LLC,Enterprise,Logistics & EXIM,Europe,246281.04,64.52,4.1,246281.04,2,3,5,3.33,At-Risk High-Value,96.06
+ACC-0416,Beacon Systems Inc.,Enterprise,SaaS,North America,240799.44,70.84,3.87,240799.44,4,2,5,3.67,At-Risk High-Value,95.76
+ACC-0188,Vanguard Industries Group,Enterprise,Wholesale,Europe,240340.2,74.77,3.83,240340.2,5,2,5,4.0,At-Risk High-Value,95.45
+ACC-0442,Vanguard Manufacturing Group,Enterprise,Logistics & EXIM,North America,236276.88,70.02,3.65,236276.88,4,2,5,3.67,At-Risk High-Value,95.15
+ACC-0358,Harbor Industries Group,Enterprise,Manufacturing,North America,231017.4,65.8,3.74,231017.4,3,2,5,3.33,At-Risk High-Value,94.85
+ACC-0012,Northstar Maritime Inc.,Enterprise,E-Commerce,North America,226020.72,65.85,3.76,226020.72,3,2,5,3.33,At-Risk High-Value,94.55
+ACC-0486,Kestrel Logistics Ltd.,Enterprise,Logistics & EXIM,APAC,225686.88,68.59,4.38,225686.88,3,4,5,4.0,Loyal,94.24
+ACC-0105,Atlas Cargo Group,Enterprise,Logistics & EXIM,North America,225293.04,11.26,1.87,225293.04,1,1,5,2.33,At-Risk High-Value,93.94
+ACC-0173,Strata Systems LLC,Enterprise,Logistics & EXIM,Europe,223766.52,68.7,5.03,223766.52,3,5,5,4.33,Loyal,93.64
+ACC-0310,Beacon Systems Group,Enterprise,Wholesale,North America,223192.92,77.38,3.96,223192.92,5,3,5,4.33,Loyal,93.33
+ACC-0282,Vanguard Systems LLC,Enterprise,Manufacturing,APAC,221276.04,60.4,4.07,221276.04,2,3,5,3.33,At-Risk High-Value,93.03
+ACC-0392,Cinder Industries Ltd.,Enterprise,SaaS,Europe,217061.52,63.93,3.83,217061.52,2,2,5,3.0,At-Risk High-Value,92.73
+ACC-0027,Quantum Port Ltd.,Enterprise,Wholesale,North America,208124.88,67.66,3.51,208124.88,3,1,5,3.0,At-Risk High-Value,92.42
+ACC-0131,Boreal Global Ltd.,Enterprise,Wholesale,North America,206647.92,72.43,4.61,206647.92,4,5,5,4.67,Champions,92.12
+ACC-0285,Catalyst Cargo Group,Enterprise,Wholesale,North America,200610.6,68.89,3.96,200610.6,4,3,5,4.0,Loyal,91.82
+ACC-0474,Boreal Cloud Corp.,Enterprise,E-Commerce,North America,187722.6,66.1,5.05,187722.6,3,5,5,4.33,Loyal,91.52
+ACC-0003,Strata Ventures Corp.,Enterprise,Logistics & EXIM,North America,180837.96,66.09,4.5,180837.96,3,4,5,4.0,Loyal,91.21
+ACC-0467,Anchor Cloud LLC,Enterprise,Manufacturing,Europe,172263.96,67.88,3.57,172263.96,3,2,5,3.33,At-Risk High-Value,90.91
+ACC-0448,Cobalt Trade Ltd.,Enterprise,E-Commerce,APAC,169451.4,23.23,1.64,169451.4,1,1,5,2.33,At-Risk High-Value,90.61
+ACC-0021,Apex Manufacturing LLC,Enterprise,Wholesale,North America,165701.04,51.8,4.72,165701.04,1,5,5,3.67,At-Risk High-Value,90.3
+ACC-0044,Solstice Warehousing Corp.,Enterprise,E-Commerce,North America,164613.72,45.53,4.27,164613.72,1,4,5,3.33,At-Risk High-Value,90.0
+ACC-0041,Pacific Analytics Inc.,Enterprise,Logistics & EXIM,APAC,163410.48,68.63,4.85,163410.48,3,5,5,4.33,Loyal,89.7
+ACC-0376,Vanguard Warehousing Inc.,Enterprise,Logistics & EXIM,APAC,160520.4,29.54,2.09,160520.4,1,1,5,2.33,At-Risk High-Value,89.39
+ACC-0428,Solstice Freightline LLC,Enterprise,Logistics & EXIM,Europe,160255.56,78.58,5.29,160255.56,5,5,5,5.0,Champions,89.09
+ACC-0214,Meridian Ventures LLC,Enterprise,Manufacturing,APAC,159986.52,78.15,4.3,159986.52,5,4,5,4.67,Champions,88.79
+ACC-0114,Boreal Supply Group,Enterprise,Wholesale,North America,159973.68,65.36,5.51,159973.68,2,5,5,4.0,At-Risk High-Value,88.48
+ACC-0063,Pacific Maritime Inc.,Enterprise,Logistics & EXIM,APAC,158622.48,63.89,4.42,158622.48,2,4,5,3.67,At-Risk High-Value,88.18
+ACC-0085,Harbor Trade Corp.,Enterprise,Wholesale,Europe,156777.0,73.48,4.67,156777.0,5,5,5,5.0,Champions,87.88
+ACC-0243,Atlas Supply Corp.,Enterprise,Manufacturing,North America,156481.68,73.83,4.28,156481.68,5,4,5,4.67,Champions,87.58
+ACC-0140,Boreal Manufacturing Group,Enterprise,E-Commerce,Europe,154940.88,60.72,4.37,154940.88,2,4,5,3.67,At-Risk High-Value,87.27
+ACC-0439,Solstice Logistics Ltd.,Enterprise,Wholesale,North America,154610.16,67.07,4.51,154610.16,3,4,5,4.0,Loyal,86.97
+ACC-0422,Pacific Fulfillment Inc.,Enterprise,E-Commerce,North America,148284.48,68.81,3.67,148284.48,3,2,5,3.33,At-Risk High-Value,86.67
+ACC-0195,Summit Fulfillment Inc.,Enterprise,Wholesale,Europe,145500.72,54.83,4.75,145500.72,1,5,5,3.67,At-Risk High-Value,86.36
+ACC-0495,Quantum Logistics Inc.,Enterprise,Manufacturing,North America,144213.24,68.93,4.99,144213.24,4,5,5,4.67,Champions,86.06
+ACC-0280,Northstar Global Inc.,Enterprise,E-Commerce,North America,143684.28,75.02,4.41,143684.28,5,4,5,4.67,Champions,85.76
+ACC-0316,Apex Supply LLC,Enterprise,SaaS,Europe,142964.64,48.21,4.74,142964.64,1,5,5,3.67,At-Risk High-Value,85.45
+ACC-0224,Frontier Maritime Corp.,Enterprise,E-Commerce,Europe,141217.68,65.84,3.93,141217.68,3,2,5,3.33,At-Risk High-Value,85.15
+ACC-0274,Vertex Distribution Ltd.,Enterprise,E-Commerce,APAC,139245.48,63.79,3.09,139245.48,2,1,5,2.67,At-Risk High-Value,84.85
+ACC-0054,Harbor Commerce LLC,Enterprise,Logistics & EXIM,North America,134450.64,76.34,3.86,134450.64,5,2,5,4.0,At-Risk High-Value,84.55
+ACC-0211,Beacon Cloud Inc.,Enterprise,SaaS,APAC,133769.88,-1.39,1.43,133769.88,1,1,5,2.33,At-Risk High-Value,84.24
+ACC-0414,Beacon Supply Ltd.,Enterprise,Wholesale,Europe,133733.76,48.72,4.09,133733.76,1,3,5,3.0,At-Risk High-Value,83.94
+ACC-0455,Cobalt Maritime LLC,Enterprise,Manufacturing,APAC,132180.84,71.1,3.65,132180.84,4,2,5,3.67,At-Risk High-Value,83.64
+ACC-0383,Ironclad Distribution Corp.,Enterprise,E-Commerce,North America,130382.16,55.8,3.82,130382.16,1,2,5,2.67,At-Risk High-Value,83.33
+ACC-0437,Harbor Cloud Ltd.,Enterprise,Logistics & EXIM,North America,130230.48,72.81,3.57,130230.48,4,2,5,3.67,At-Risk High-Value,83.03
+ACC-0449,Cobalt Cloud Corp.,Enterprise,E-Commerce,North America,126333.24,68.46,4.35,126333.24,3,4,5,4.0,Loyal,82.73
+ACC-0103,Delta Logistics Inc.,Enterprise,SaaS,Europe,124188.84,64.62,4.02,124188.84,2,3,5,3.33,At-Risk High-Value,82.42
+ACC-0040,Ironclad Industries LLC,Enterprise,Logistics & EXIM,North America,122901.96,-7.13,2.24,122901.96,1,1,5,2.33,At-Risk High-Value,82.12
+ACC-0075,Anchor Global LLC,Enterprise,SaaS,North America,122899.2,16.7,1.64,122899.2,1,1,5,2.33,At-Risk High-Value,81.82
+ACC-0113,Harbor Commerce Group,Enterprise,E-Commerce,Europe,118800.24,61.37,3.62,118800.24,2,2,5,3.0,At-Risk High-Value,81.52
+ACC-0002,Frontier Freight Inc.,Enterprise,Manufacturing,APAC,117200.04,61.43,4.73,117200.04,2,5,5,4.0,At-Risk High-Value,81.21
+ACC-0329,Strata Logistics Group,Enterprise,Manufacturing,APAC,114913.44,65.91,3.62,114913.44,3,2,5,3.33,At-Risk High-Value,80.91
+ACC-0456,Solstice Freight Group,Enterprise,Logistics & EXIM,APAC,109531.68,68.73,4.25,109531.68,3,4,5,4.0,Loyal,80.61
+ACC-0192,Solstice Analytics LLC,Enterprise,Manufacturing,APAC,107684.04,68.39,4.44,107684.04,3,4,5,4.0,Loyal,80.3
+ACC-0338,Summit Cloud LLC,Enterprise,E-Commerce,North America,105527.76,71.02,3.83,105527.76,4,2,4,3.33,At-Risk High-Value,80.0
+ACC-0157,Pacific Industries LLC,Enterprise,Logistics & EXIM,North America,105165.6,53.54,3.56,105165.6,1,2,4,2.33,At-Risk High-Value,79.7
+ACC-0317,Crest Cloud Ltd.,Enterprise,E-Commerce,Europe,103211.16,5.06,1.2,103211.16,1,1,4,2.0,At-Risk High-Value,79.39
+ACC-0367,Solstice Freightline Ltd.,Enterprise,Logistics & EXIM,APAC,98955.96,72.74,4.1,98955.96,4,3,4,3.67,Loyal,79.09
+ACC-0152,Frontier Commerce LLC,Enterprise,Wholesale,North America,97871.88,78.34,3.45,97871.88,5,1,4,3.33,At-Risk High-Value,78.79
+ACC-0499,Helios Dynamics Inc.,Enterprise,Manufacturing,APAC,93298.8,67.83,4.32,93298.8,3,4,4,3.67,Loyal,78.48
+ACC-0028,Cobalt Freightline LLC,Enterprise,Manufacturing,North America,92675.28,78.55,4.07,92675.28,5,3,4,4.0,Loyal,78.18
+ACC-0220,Harbor Analytics Inc.,Enterprise,Logistics & EXIM,APAC,92252.76,79.98,3.79,92252.76,5,2,4,3.67,At-Risk High-Value,77.88
+ACC-0079,Pacific Dynamics Inc.,Enterprise,E-Commerce,APAC,90556.44,72.22,4.01,90556.44,4,3,4,3.67,Loyal,77.58
+ACC-0219,Boreal Maritime LLC,Growth,E-Commerce,Europe,86780.28,61.23,3.82,86780.28,2,2,4,2.67,At-Risk High-Value,77.27
+ACC-0197,Anchor Freightline Inc.,Growth,Logistics & EXIM,North America,80319.84,64.08,4.12,80319.84,2,3,4,3.0,At-Risk High-Value,76.97
+ACC-0346,Redwood Maritime Corp.,Enterprise,E-Commerce,Europe,78971.52,71.77,4.46,78971.52,4,4,4,4.0,Champions,76.67
+ACC-0167,Pacific Dynamics Group,Growth,SaaS,APAC,73741.68,63.22,3.93,73741.68,2,3,4,3.0,At-Risk High-Value,76.36
+ACC-0189,Atlas Freightline Corp.,Growth,Logistics & EXIM,Europe,59201.76,-29.21,1.33,59201.76,1,1,4,2.0,At-Risk High-Value,76.06
+ACC-0142,Delta Supply Ltd.,Growth,SaaS,North America,56742.6,75.69,3.92,56742.6,5,2,4,3.67,At-Risk High-Value,75.76
+ACC-0082,Redwood Logistics Group,Growth,Wholesale,North America,55588.68,74.27,4.48,55588.68,5,4,4,4.33,Champions,75.45
+ACC-0300,Vertex Ventures LLC,Growth,Manufacturing,Europe,55272.72,70.47,3.27,55272.72,4,1,4,3.0,At-Risk High-Value,75.15
+ACC-0097,Vanguard Freight Inc.,Growth,Logistics & EXIM,North America,53019.36,74.53,3.94,53019.36,5,3,4,4.0,Loyal,74.85
+ACC-0290,Beacon Manufacturing LLC,Growth,E-Commerce,North America,52377.84,63.36,3.64,52377.84,2,2,4,2.67,At-Risk High-Value,74.55
+ACC-0400,Vertex Logistics Inc.,Growth,Manufacturing,North America,51894.36,75.83,3.59,51894.36,5,2,4,3.67,At-Risk High-Value,74.24
+ACC-0284,Delta Ventures Ltd.,Growth,E-Commerce,North America,51358.32,71.69,3.75,51358.32,4,2,4,3.33,At-Risk High-Value,73.94
+ACC-0065,Cobalt Dynamics Inc.,Growth,Manufacturing,APAC,51307.2,69.4,3.78,51307.2,4,2,4,3.33,At-Risk High-Value,73.64
+ACC-0497,Pacific Global LLC,Growth,SaaS,North America,51249.72,20.09,1.65,51249.72,1,1,4,2.0,At-Risk High-Value,73.33
+ACC-0190,Kestrel Freight Ltd.,Growth,E-Commerce,North America,51071.52,68.84,4.56,51071.52,4,5,4,4.33,Champions,73.03
+ACC-0112,Boreal Maritime Ltd.,Growth,Manufacturing,Europe,49869.6,58.93,4.0,49869.6,2,3,4,3.0,At-Risk High-Value,72.73
+ACC-0001,Vertex Warehousing Group,Growth,Logistics & EXIM,Europe,49825.2,64.07,5.01,49825.2,2,5,4,3.67,At-Risk High-Value,72.42
+ACC-0430,Boreal Manufacturing Inc.,Growth,Manufacturing,North America,49284.72,73.2,4.23,49284.72,5,3,4,4.0,Loyal,72.12
+ACC-0362,Harbor Trade Group,Growth,Manufacturing,APAC,48139.8,72.58,3.38,48139.8,4,1,4,3.0,At-Risk High-Value,71.82
+ACC-0479,Quantum Cargo LLC,Growth,E-Commerce,Europe,47454.24,71.51,5.24,47454.24,4,5,4,4.33,Champions,71.52
+ACC-0174,Helios Industries Inc.,Growth,SaaS,North America,47206.68,65.29,4.33,47206.68,2,4,4,3.33,At-Risk High-Value,71.21
+ACC-0067,Anchor Fulfillment Corp.,Growth,Manufacturing,North America,46897.92,80.88,4.1,46897.92,5,3,4,4.0,Loyal,70.91
+ACC-0029,Strata Maritime Corp.,Growth,SaaS,North America,46569.24,71.34,3.3,46569.24,4,1,4,3.0,At-Risk High-Value,70.61
+ACC-0215,Atlas Analytics LLC,Growth,Manufacturing,North America,45871.92,62.31,5.35,45871.92,2,5,4,3.67,At-Risk High-Value,70.3
+ACC-0153,Pacific Warehousing Ltd.,Growth,Logistics & EXIM,North America,45615.6,56.9,3.96,45615.6,1,3,4,2.67,At-Risk High-Value,70.0
+ACC-0217,Catalyst Cloud Inc.,Growth,Manufacturing,North America,45259.92,65.23,4.96,45259.92,2,5,4,3.67,At-Risk High-Value,69.7
+ACC-0458,Pacific Dynamics Ltd.,Growth,Manufacturing,North America,44783.4,68.19,3.5,44783.4,3,1,4,2.67,At-Risk High-Value,69.39
+ACC-0406,Vanguard Freight Ltd.,Growth,Manufacturing,North America,44667.6,-18.86,2.4,44667.6,1,1,4,2.0,At-Risk High-Value,69.09
+ACC-0340,Summit Freight Corp.,Growth,Manufacturing,Europe,44418.84,60.35,4.83,44418.84,2,5,4,3.67,At-Risk High-Value,68.79
+ACC-0006,Summit Freight Ltd.,Growth,Manufacturing,Europe,43582.8,70.14,5.12,43582.8,4,5,4,4.33,Champions,68.48
+ACC-0031,Catalyst Global Corp.,Growth,E-Commerce,North America,43571.76,32.23,2.12,43571.76,1,1,4,2.0,At-Risk High-Value,68.18
+ACC-0476,Cinder Logistics Inc.,Growth,E-Commerce,North America,43430.4,67.92,4.56,43430.4,3,5,4,4.0,Loyal,67.88
+ACC-0482,Harbor Warehousing Ltd.,Growth,Logistics & EXIM,North America,43198.08,78.87,5.0,43198.08,5,5,4,4.67,Champions,67.58
+ACC-0159,Quantum Fulfillment LLC,Growth,Manufacturing,North America,43179.48,68.87,4.35,43179.48,4,4,4,4.0,Champions,67.27
+ACC-0331,Beacon Industries Ltd.,Growth,SaaS,North America,43066.56,-43.43,1.49,43066.56,1,1,4,2.0,At-Risk High-Value,66.97
+ACC-0066,Solstice Freight Inc.,Growth,Wholesale,North America,42910.56,50.97,4.46,42910.56,1,4,4,3.0,At-Risk High-Value,66.67
+ACC-0272,Helios Fulfillment Group,Growth,Manufacturing,Europe,42123.6,74.0,4.1,42123.6,5,3,4,4.0,Loyal,66.36
+ACC-0395,Ironclad Freightline LLC,Growth,SaaS,North America,42071.88,14.57,2.06,42071.88,1,1,4,2.0,At-Risk High-Value,66.06
+ACC-0461,Meridian Analytics Ltd.,Growth,SaaS,Europe,42029.52,66.72,4.91,42029.52,3,5,4,4.0,Loyal,65.76
+ACC-0064,Northstar Warehousing Group,Growth,E-Commerce,APAC,41036.16,73.67,3.18,41036.16,5,1,4,3.33,At-Risk High-Value,65.45
+ACC-0327,Kestrel Cloud Corp.,Growth,Manufacturing,Europe,40641.96,68.2,4.38,40641.96,3,4,4,3.67,Loyal,65.15
+ACC-0490,Redwood Industries Inc.,Growth,Manufacturing,North America,38963.4,68.3,4.07,38963.4,3,3,4,3.33,Loyal,64.85
+ACC-0324,Helios Industries LLC,Growth,SaaS,Europe,38855.16,73.22,4.17,38855.16,5,3,4,4.0,Loyal,64.55
+ACC-0314,Delta Fulfillment Corp.,Growth,Logistics & EXIM,North America,38705.52,79.26,4.42,38705.52,5,4,4,4.33,Champions,64.24
+ACC-0172,Pacific Trade Inc.,Growth,SaaS,Europe,38623.8,73.0,4.05,38623.8,5,3,4,4.0,Loyal,63.94
+ACC-0138,Ironclad Dynamics Inc.,Growth,Manufacturing,APAC,38590.8,77.22,4.28,38590.8,5,4,4,4.33,Champions,63.64
+ACC-0213,Apex Ventures Ltd.,Growth,E-Commerce,APAC,38560.92,71.24,5.13,38560.92,4,5,4,4.33,Champions,63.33
+ACC-0379,Harbor Freightline LLC,Growth,E-Commerce,Europe,37944.36,67.12,3.89,37944.36,3,2,4,3.0,At-Risk High-Value,63.03
+ACC-0148,Beacon Trade LLC,Growth,SaaS,APAC,37802.52,69.89,4.43,37802.52,4,4,4,4.0,Champions,62.73
+ACC-0037,Crest Warehousing Inc.,Growth,Manufacturing,APAC,37652.4,71.55,4.4,37652.4,4,4,4,4.0,Champions,62.42
+ACC-0208,Frontier Port Inc.,Growth,E-Commerce,North America,37559.52,72.92,3.4,37559.52,4,1,4,3.0,At-Risk High-Value,62.12
+ACC-0199,Ironclad Logistics Group,Growth,Manufacturing,APAC,37149.84,66.92,4.29,37149.84,3,4,4,3.67,Loyal,61.82
+ACC-0137,Catalyst Manufacturing Group,Growth,Manufacturing,North America,37046.16,73.24,3.74,37046.16,5,2,4,3.67,At-Risk High-Value,61.52
+ACC-0139,Kestrel Systems Group,Growth,Logistics & EXIM,North America,36411.96,68.24,3.48,36411.96,3,1,4,2.67,At-Risk High-Value,61.21
+ACC-0423,Ironclad Supply LLC,Growth,Manufacturing,North America,36348.0,73.28,4.7,36348.0,5,5,4,4.67,Champions,60.91
+ACC-0289,Summit Port Group,Growth,Manufacturing,APAC,36182.64,72.03,3.55,36182.64,4,2,4,3.33,At-Risk High-Value,60.61
+ACC-0086,Summit Manufacturing Corp.,Growth,SaaS,APAC,36133.44,35.62,1.85,36133.44,1,1,4,2.0,At-Risk High-Value,60.3
+ACC-0360,Redwood Logistics Ltd.,Growth,Logistics & EXIM,North America,36043.2,69.16,4.23,36043.2,4,3,3,3.33,Loyal,60.0
+ACC-0074,Cinder Systems Ltd.,Growth,Wholesale,APAC,35772.84,63.54,4.54,35772.84,2,4,3,3.0,Need Attention,59.7
+ACC-0491,Apex Fulfillment Group,Growth,Logistics & EXIM,North America,33356.76,77.29,4.0,33356.76,5,3,3,3.67,Loyal,59.39
+ACC-0078,Frontier Fulfillment Group,Growth,E-Commerce,APAC,33338.16,-26.71,1.68,33338.16,1,1,3,1.67,Need Attention,59.09
+ACC-0332,Anchor Freight LLC,Growth,E-Commerce,APAC,33225.36,75.98,4.07,33225.36,5,3,3,3.67,Loyal,58.79
+ACC-0009,Cinder Supply Corp.,Growth,SaaS,North America,33012.0,60.62,3.08,33012.0,2,1,3,2.0,Need Attention,58.48
+ACC-0117,Quantum Global Inc.,Growth,Logistics & EXIM,North America,32812.08,51.06,4.41,32812.08,1,4,3,2.67,Need Attention,58.18
+ACC-0034,Pacific Manufacturing Inc.,Growth,Wholesale,Europe,32753.64,69.52,4.18,32753.64,4,3,3,3.33,Loyal,57.88
+ACC-0102,Apex Cloud Corp.,Growth,Manufacturing,North America,32676.48,71.02,4.3,32676.48,4,4,3,3.67,Loyal,57.58
+ACC-0178,Catalyst Port Corp.,Growth,Manufacturing,North America,32163.0,57.88,3.4,32163.0,1,1,3,1.67,Need Attention,57.27
+ACC-0404,Northstar Freight Corp.,Growth,Manufacturing,North America,31795.56,72.94,3.63,31795.56,4,2,3,3.0,Potential Loyalists,56.97
+ACC-0236,Anchor Supply LLC,Growth,Logistics & EXIM,Europe,31669.56,64.1,3.94,31669.56,2,3,3,2.67,Need Attention,56.67
+ACC-0106,Vanguard Warehousing LLC,Growth,SaaS,North America,31587.12,64.71,4.1,31587.12,2,3,3,2.67,Need Attention,56.36
+ACC-0279,Redwood Systems Group,Growth,Wholesale,North America,30884.28,68.77,5.08,30884.28,3,5,3,3.67,Loyal,56.06
+ACC-0149,Cinder Trade Ltd.,Growth,E-Commerce,APAC,30759.0,67.97,3.67,30759.0,3,2,3,2.67,Need Attention,55.76
+ACC-0337,Ironclad Trade Group,Growth,Logistics & EXIM,North America,29435.16,66.42,4.47,29435.16,3,4,3,3.33,Loyal,55.45
+ACC-0457,Redwood Warehousing Group,Growth,Logistics & EXIM,Europe,28859.76,65.29,4.5,28859.76,2,4,3,3.0,Need Attention,55.15
+ACC-0104,Vertex Global Corp.,Growth,SaaS,APAC,28617.24,66.46,3.68,28617.24,3,2,3,2.67,Need Attention,54.85
+ACC-0342,Strata Trade Inc.,Growth,SaaS,Europe,28597.8,65.78,4.79,28597.8,3,5,3,3.67,Loyal,54.55
+ACC-0361,Strata Distribution LLC,Growth,E-Commerce,Europe,28486.44,68.26,5.04,28486.44,3,5,3,3.67,Loyal,54.24
+ACC-0175,Summit Freight LLC,Growth,E-Commerce,APAC,28187.76,73.99,4.54,28187.76,5,4,3,4.0,Loyal,53.94
+ACC-0335,Apex Port Group,Growth,Wholesale,North America,27803.28,63.03,4.12,27803.28,2,3,3,2.67,Need Attention,53.64
+ACC-0212,Vanguard Freight Group,Growth,SaaS,North America,27273.0,69.39,3.69,27273.0,4,2,3,3.0,Potential Loyalists,53.33
+ACC-0049,Ironclad Freightline Group,Growth,Wholesale,North America,26681.52,-4.82,2.21,26681.52,1,1,3,1.67,Need Attention,53.03
+ACC-0018,Pacific Cargo Ltd.,Growth,SaaS,APAC,25876.44,64.44,5.1,25876.44,2,5,3,3.33,Need Attention,52.73
+ACC-0098,Anchor Freight Ltd.,Growth,SaaS,North America,25656.84,61.83,4.05,25656.84,2,3,3,2.67,Need Attention,52.42
+ACC-0307,Frontier Manufacturing Inc.,Growth,E-Commerce,North America,25641.0,65.61,3.23,25641.0,3,1,3,2.33,Need Attention,52.12
+ACC-0073,Harbor Cargo Corp.,Growth,Manufacturing,Europe,25464.72,60.07,4.96,25464.72,2,5,3,3.33,Need Attention,51.82
+ACC-0121,Anchor Analytics LLC,Growth,E-Commerce,North America,24034.92,64.3,4.34,24034.92,2,4,3,3.0,Need Attention,51.52
+ACC-0368,Quantum Warehousing Group,Growth,Logistics & EXIM,North America,23547.6,61.84,4.28,23547.6,2,4,3,3.0,Need Attention,51.21
+ACC-0380,Solstice Freight Ltd.,Growth,Manufacturing,Europe,23433.96,26.28,2.45,23433.96,1,1,3,1.67,Need Attention,50.91
+ACC-0334,Quantum Dynamics LLC,Growth,Wholesale,North America,23432.88,59.17,3.78,23432.88,2,2,3,2.33,Need Attention,50.61
+ACC-0221,Catalyst Dynamics Ltd.,Growth,Logistics & EXIM,North America,23352.72,76.05,4.42,23352.72,5,4,3,4.0,Loyal,50.3
+ACC-0466,Redwood Port Corp.,Growth,E-Commerce,North America,23055.12,66.33,4.43,23055.12,3,4,3,3.33,Loyal,50.0
+ACC-0304,Crest Freight Group,Growth,Logistics & EXIM,Europe,22993.56,44.58,3.54,22993.56,1,2,3,2.0,Need Attention,49.7
+ACC-0198,Boreal Distribution Group,Growth,E-Commerce,APAC,21600.12,65.81,4.16,21600.12,3,3,3,3.0,Loyal,49.39
+ACC-0270,Ironclad Maritime Ltd.,Growth,E-Commerce,APAC,21411.36,75.38,4.56,21411.36,5,5,3,4.33,Loyal,49.09
+ACC-0301,Northstar Logistics Corp.,Growth,Logistics & EXIM,Europe,21267.24,64.43,3.98,21267.24,2,3,3,2.67,Need Attention,48.79
+ACC-0111,Pacific Trade Corp.,Growth,Logistics & EXIM,North America,21246.0,56.7,4.21,21246.0,1,3,3,2.33,Need Attention,48.48
+ACC-0261,Delta Global Corp.,Growth,Logistics & EXIM,North America,20698.2,65.0,3.97,20698.2,2,3,3,2.67,Need Attention,48.18
+ACC-0336,Atlas Logistics Corp.,Growth,SaaS,North America,20164.08,18.29,1.85,20164.08,1,1,3,1.67,Need Attention,47.88
+ACC-0024,Strata Dynamics Corp.,Growth,E-Commerce,Europe,19433.64,69.62,3.82,19433.64,4,2,3,3.0,Potential Loyalists,47.58
+ACC-0382,Frontier Fulfillment Inc.,Growth,Logistics & EXIM,Europe,15444.6,73.0,3.99,15444.6,4,3,3,3.33,Loyal,47.27
+ACC-0154,Vertex Warehousing LLC,Starter,Logistics & EXIM,North America,14458.56,4.84,1.83,14458.56,1,1,3,1.67,Need Attention,46.97
+ACC-0134,Meridian Logistics Inc.,Starter,SaaS,Europe,13801.44,79.2,4.24,13801.44,5,3,3,3.67,Loyal,46.67
+ACC-0218,Cobalt Trade Inc.,Starter,E-Commerce,Europe,13202.88,69.34,4.69,13202.88,4,5,3,4.0,Loyal,46.36
+ACC-0344,Crest Warehousing Ltd.,Starter,E-Commerce,APAC,11869.56,71.31,3.94,11869.56,4,3,3,3.33,Loyal,46.06
+ACC-0252,Northstar Ventures Group,Starter,Logistics & EXIM,North America,11641.32,1.8,1.96,11641.32,1,1,3,1.67,Need Attention,45.76
+ACC-0468,Solstice Distribution Ltd.,Starter,Logistics & EXIM,APAC,11576.52,66.34,3.07,11576.52,3,1,3,2.33,Need Attention,45.45
+ACC-0302,Cobalt Maritime Ltd.,Starter,E-Commerce,Europe,11348.4,66.82,4.65,11348.4,3,5,3,3.67,Loyal,45.15
+ACC-0478,Quantum Maritime Group,Starter,Wholesale,APAC,11170.8,70.17,3.79,11170.8,4,2,3,3.0,Potential Loyalists,44.85
+ACC-0120,Ironclad Distribution Group,Starter,Wholesale,North America,11136.36,47.2,4.33,11136.36,1,4,3,2.67,Need Attention,44.55
+ACC-0181,Catalyst Maritime LLC,Starter,SaaS,Europe,10766.52,30.18,1.72,10766.52,1,1,3,1.67,Need Attention,44.24
+ACC-0017,Ironclad Analytics Inc.,Starter,E-Commerce,North America,10669.08,71.4,3.84,10669.08,4,2,3,3.0,Potential Loyalists,43.94
+ACC-0267,Boreal Logistics Corp.,Starter,Logistics & EXIM,APAC,10599.36,64.36,3.13,10599.36,2,1,3,2.0,Need Attention,43.64
+ACC-0409,Catalyst Trade Ltd.,Starter,Wholesale,APAC,10582.08,54.18,4.26,10582.08,1,4,3,2.67,Need Attention,43.33
+ACC-0402,Kestrel Industries Ltd.,Starter,Logistics & EXIM,North America,10322.52,76.96,4.49,10322.52,5,4,3,4.0,Loyal,43.03
+ACC-0202,Summit Global Corp.,Starter,E-Commerce,APAC,10284.0,77.91,4.8,10284.0,5,5,3,4.33,Loyal,42.73
+ACC-0010,Crest Trade LLC,Starter,Manufacturing,Europe,9991.92,30.98,1.79,9991.92,1,1,3,1.67,Need Attention,42.42
+ACC-0328,Helios Maritime LLC,Starter,E-Commerce,Europe,9956.4,57.82,4.49,9956.4,1,4,3,2.67,Need Attention,42.12
+ACC-0372,Atlas Freightline Group,Starter,Wholesale,North America,9941.88,75.21,3.55,9941.88,5,2,3,3.33,Potential Loyalists,41.82
+ACC-0308,Beacon Industries Group,Starter,E-Commerce,North America,9831.0,60.21,3.79,9831.0,2,2,3,2.33,Need Attention,41.52
+ACC-0016,Redwood Cloud Group,Starter,Logistics & EXIM,North America,9737.88,79.82,3.93,9737.88,5,2,3,3.33,Potential Loyalists,41.21
+ACC-0275,Cinder Industries LLC,Starter,Logistics & EXIM,Europe,9614.52,64.18,4.55,9614.52,2,4,3,3.0,Need Attention,40.91
+ACC-0321,Atlas Dynamics Corp.,Starter,E-Commerce,APAC,9503.04,75.35,3.24,9503.04,5,1,3,3.0,Potential Loyalists,40.61
+ACC-0235,Helios Manufacturing Group,Starter,Logistics & EXIM,APAC,9500.76,75.79,4.59,9500.76,5,5,3,4.33,Loyal,40.3
+ACC-0046,Pacific Trade Ltd.,Starter,Manufacturing,North America,9419.4,73.22,4.71,9419.4,5,5,2,4.0,Potential Loyalists,40.0
+ACC-0436,Delta Port LLC,Starter,Wholesale,North America,9397.32,59.38,4.09,9397.32,2,3,2,2.33,Dormant / Low-Value,39.7
+ACC-0333,Beacon Freight Corp.,Starter,E-Commerce,North America,9297.24,63.83,4.75,9297.24,2,5,2,3.0,Dormant / Low-Value,39.39
+ACC-0427,Beacon Cargo Ltd.,Starter,Logistics & EXIM,North America,9093.36,62.55,4.49,9093.36,2,4,2,2.67,Dormant / Low-Value,39.09
+ACC-0151,Apex Port Ltd.,Starter,Logistics & EXIM,North America,9067.8,-8.61,1.48,9067.8,1,1,2,1.33,Dormant / Low-Value,38.79
+ACC-0180,Atlas Trade Group,Starter,Logistics & EXIM,Europe,9044.04,71.48,3.77,9044.04,4,2,2,2.67,Potential Loyalists,38.48
+ACC-0186,Meridian Warehousing LLC,Starter,SaaS,North America,9023.64,73.92,4.72,9023.64,5,5,2,4.0,Potential Loyalists,38.18
+ACC-0260,Pacific Cargo Corp.,Starter,Wholesale,APAC,9022.8,61.25,4.95,9022.8,2,5,2,3.0,Dormant / Low-Value,37.88
+ACC-0464,Cobalt Analytics Inc.,Starter,Manufacturing,North America,8981.28,72.96,4.36,8981.28,4,4,2,3.33,Potential Loyalists,37.58
+ACC-0241,Ironclad Logistics Inc.,Starter,Wholesale,North America,8979.84,70.25,3.37,8979.84,4,1,2,2.33,Potential Loyalists,37.27
+ACC-0023,Frontier Freightline Corp.,Starter,Wholesale,APAC,8908.8,67.06,4.34,8908.8,3,4,2,3.0,Need Attention,36.97
+ACC-0472,Crest Logistics Ltd.,Starter,Logistics & EXIM,APAC,8908.2,53.72,4.15,8908.2,1,3,2,2.0,Dormant / Low-Value,36.67
+ACC-0035,Beacon Cargo Group,Starter,Manufacturing,North America,8902.08,70.68,4.34,8902.08,4,4,2,3.33,Potential Loyalists,36.36
+ACC-0323,Quantum Trade Group,Starter,Logistics & EXIM,Europe,8894.64,75.78,3.43,8894.64,5,1,2,2.67,Potential Loyalists,36.06
+ACC-0446,Delta Dynamics Ltd.,Starter,E-Commerce,APAC,8889.6,69.69,3.03,8889.6,4,1,2,2.33,Potential Loyalists,35.76
+ACC-0425,Ironclad Warehousing Inc.,Starter,Manufacturing,North America,8888.88,63.14,4.16,8888.88,2,3,2,2.33,Dormant / Low-Value,35.45
+ACC-0397,Frontier Port Ltd.,Starter,E-Commerce,Europe,8874.96,74.24,3.25,8874.96,5,1,2,2.67,Potential Loyalists,35.15
+ACC-0388,Vanguard Manufacturing Corp.,Starter,Manufacturing,North America,8821.8,72.04,4.09,8821.8,4,3,2,3.0,Potential Loyalists,34.85
+ACC-0349,Catalyst Fulfillment Inc.,Starter,Manufacturing,North America,8765.88,56.84,3.96,8765.88,1,3,2,2.0,Dormant / Low-Value,34.55
+ACC-0163,Vanguard Industries Ltd.,Starter,SaaS,APAC,8720.28,25.59,1.9,8720.28,1,1,2,1.33,Dormant / Low-Value,34.24
+ACC-0088,Ironclad Cloud Group,Starter,SaaS,Europe,8676.0,58.86,3.7,8676.0,2,2,2,2.0,Dormant / Low-Value,33.94
+ACC-0454,Anchor Logistics Corp.,Starter,Wholesale,APAC,8602.68,67.14,4.08,8602.68,3,3,2,2.67,Need Attention,33.64
+ACC-0147,Meridian Systems Ltd.,Starter,SaaS,North America,8475.0,78.51,5.25,8475.0,5,5,2,4.0,Potential Loyalists,33.33
+ACC-0438,Cinder Freight Group,Starter,E-Commerce,Europe,8452.56,71.95,3.99,8452.56,4,3,2,3.0,Potential Loyalists,33.03
+ACC-0291,Beacon Global Inc.,Starter,Manufacturing,Europe,8448.24,69.29,3.88,8448.24,4,2,2,2.67,Potential Loyalists,32.73
+ACC-0251,Vanguard Systems Inc.,Starter,Logistics & EXIM,Europe,8445.12,71.0,4.36,8445.12,4,4,2,3.33,Potential Loyalists,32.42
+ACC-0377,Vanguard Freight LLC,Starter,E-Commerce,North America,8322.84,74.57,3.41,8322.84,5,1,2,2.67,Potential Loyalists,32.12
+ACC-0355,Catalyst Industries Ltd.,Starter,Wholesale,APAC,8156.28,74.37,4.07,8156.28,5,3,2,3.33,Potential Loyalists,31.82
+ACC-0143,Beacon Freight Group,Starter,SaaS,North America,8147.52,67.9,4.87,8147.52,3,5,2,3.33,Need Attention,31.52
+ACC-0269,Northstar Ventures Ltd.,Starter,E-Commerce,North America,8067.12,22.39,2.44,8067.12,1,1,2,1.33,Dormant / Low-Value,31.21
+ACC-0298,Cobalt Global Inc.,Starter,Logistics & EXIM,North America,8004.96,82.99,5.24,8004.96,5,5,2,4.0,Potential Loyalists,30.91
+ACC-0253,Redwood Maritime LLC,Starter,Logistics & EXIM,APAC,7959.0,71.09,4.57,7959.0,4,5,2,3.67,Potential Loyalists,30.61
+ACC-0278,Catalyst Dynamics Corp.,Starter,Logistics & EXIM,North America,7954.68,14.28,2.06,7954.68,1,1,2,1.33,Dormant / Low-Value,30.3
+ACC-0417,Summit Fulfillment Ltd.,Starter,E-Commerce,Europe,7885.8,69.63,4.82,7885.8,4,5,2,3.67,Potential Loyalists,30.0
+ACC-0084,Summit Analytics Corp.,Starter,SaaS,North America,7803.84,70.09,4.21,7803.84,4,3,2,3.0,Potential Loyalists,29.7
+ACC-0045,Strata Supply Corp.,Starter,Logistics & EXIM,North America,7759.44,66.54,3.84,7759.44,3,2,2,2.33,Need Attention,29.39
+ACC-0227,Atlas Analytics Inc.,Starter,Manufacturing,North America,7728.72,64.39,4.81,7728.72,2,5,2,3.0,Dormant / Low-Value,29.09
+ACC-0419,Harbor Analytics Corp.,Starter,Wholesale,Europe,7599.72,67.47,4.57,7599.72,3,5,2,3.33,Need Attention,28.79
+ACC-0210,Ironclad Supply Corp.,Starter,Manufacturing,North America,7592.4,-0.72,1.26,7592.4,1,1,2,1.33,Dormant / Low-Value,28.48
+ACC-0228,Cobalt Cargo Ltd.,Starter,Manufacturing,APAC,7559.52,71.58,4.78,7559.52,4,5,2,3.67,Potential Loyalists,28.18
+ACC-0050,Strata Analytics Corp.,Starter,Logistics & EXIM,North America,7559.16,71.07,3.37,7559.16,4,1,2,2.33,Potential Loyalists,27.88
+ACC-0144,Anchor Manufacturing LLC,Starter,SaaS,North America,7530.48,53.14,4.33,7530.48,1,4,2,2.33,Dormant / Low-Value,27.58
+ACC-0297,Cobalt Distribution Group,Starter,Logistics & EXIM,Europe,7527.12,67.31,3.8,7527.12,3,2,2,2.33,Need Attention,27.27
+ACC-0030,Northstar Supply LLC,Starter,Manufacturing,North America,7457.64,67.83,3.29,7457.64,3,1,2,2.0,Need Attention,26.97
+ACC-0226,Cinder Freight Inc.,Starter,Wholesale,North America,7451.88,66.15,4.41,7451.88,3,4,2,3.0,Need Attention,26.67
+ACC-0257,Solstice Ventures Corp.,Starter,SaaS,North America,7428.12,75.21,4.88,7428.12,5,5,2,4.0,Potential Loyalists,26.36
+ACC-0494,Cinder Fulfillment Group,Starter,SaaS,North America,7360.92,60.96,4.42,7360.92,2,4,2,2.67,Dormant / Low-Value,26.06
+ACC-0369,Summit Manufacturing LLC,Starter,Logistics & EXIM,Europe,7272.12,75.65,3.95,7272.12,5,3,2,3.33,Potential Loyalists,25.76
+ACC-0056,Cobalt Ventures Inc.,Starter,E-Commerce,Europe,7250.88,49.37,4.54,7250.88,1,4,2,2.33,Dormant / Low-Value,25.45
+ACC-0431,Pacific Freight LLC,Starter,Wholesale,Europe,7231.44,4.96,2.08,7231.44,1,1,2,1.33,Dormant / Low-Value,25.15
+ACC-0370,Harbor Port Ltd.,Starter,Manufacturing,APAC,7219.2,46.65,4.66,7219.2,1,5,2,2.67,Dormant / Low-Value,24.85
+ACC-0488,Delta Supply Inc.,Starter,Manufacturing,Europe,7174.68,74.88,4.42,7174.68,5,4,2,3.67,Potential Loyalists,24.55
+ACC-0485,Harbor Global Ltd.,Starter,E-Commerce,Europe,7169.52,64.87,4.93,7169.52,2,5,2,3.0,Dormant / Low-Value,24.24
+ACC-0311,Strata Distribution Group,Starter,Manufacturing,North America,7136.28,59.34,4.17,7136.28,2,3,2,2.33,Dormant / Low-Value,23.94
+ACC-0193,Boreal Cargo LLC,Starter,Wholesale,North America,7062.48,67.73,4.56,7062.48,3,5,2,3.33,Need Attention,23.64
+ACC-0231,Vertex Freight LLC,Starter,Logistics & EXIM,APAC,6922.68,71.09,4.68,6922.68,4,5,2,3.67,Potential Loyalists,23.33
+ACC-0403,Catalyst Supply Ltd.,Starter,Wholesale,APAC,6854.28,69.29,3.56,6854.28,4,2,2,2.67,Potential Loyalists,23.03
+ACC-0418,Meridian Dynamics Group,Starter,E-Commerce,Europe,6823.44,64.16,3.85,6823.44,2,2,2,2.0,Dormant / Low-Value,22.73
+ACC-0453,Beacon Analytics Corp.,Starter,Wholesale,Europe,6742.32,76.74,4.3,6742.32,5,4,2,3.67,Potential Loyalists,22.42
+ACC-0038,Beacon Cargo Inc.,Starter,Manufacturing,Europe,6695.64,66.02,3.72,6695.64,3,2,2,2.33,Need Attention,22.12
+ACC-0352,Kestrel Ventures Ltd.,Starter,SaaS,APAC,6577.92,71.91,3.08,6577.92,4,1,2,2.33,Potential Loyalists,21.82
+ACC-0232,Catalyst Dynamics Group,Starter,E-Commerce,North America,6532.44,63.23,3.38,6532.44,2,1,2,1.67,Dormant / Low-Value,21.52
+ACC-0500,Northstar Industries Ltd.,Starter,E-Commerce,Europe,6487.44,70.64,4.07,6487.44,4,3,2,3.0,Potential Loyalists,21.21
+ACC-0052,Beacon Freightline Ltd.,Starter,Logistics & EXIM,North America,6399.96,63.32,3.51,6399.96,2,2,2,2.0,Dormant / Low-Value,20.91
+ACC-0440,Strata Maritime Group,Starter,Wholesale,North America,6383.28,65.3,4.43,6383.28,2,4,2,2.67,Dormant / Low-Value,20.61
+ACC-0222,Boreal Systems Ltd.,Starter,Logistics & EXIM,North America,6378.6,78.61,3.85,6378.6,5,2,2,3.0,Potential Loyalists,20.3
+ACC-0408,Crest Global LLC,Starter,Logistics & EXIM,North America,6324.0,67.09,4.56,6324.0,3,4,1,2.67,Need Attention,20.0
+ACC-0441,Vertex Industries Ltd.,Starter,Logistics & EXIM,North America,6246.48,70.92,4.02,6246.48,4,3,1,2.67,Potential Loyalists,19.7
+ACC-0384,Cinder Freight Ltd.,Starter,Wholesale,Europe,6240.48,66.98,4.56,6240.48,3,4,1,2.67,Need Attention,19.39
+ACC-0286,Vanguard Logistics LLC,Starter,Wholesale,APAC,6132.24,70.35,4.02,6132.24,4,3,1,2.67,Potential Loyalists,19.09
+ACC-0281,Catalyst Industries Corp.,Starter,Manufacturing,North America,6028.2,61.35,4.51,6028.2,2,4,1,2.33,Dormant / Low-Value,18.79
+ACC-0394,Quantum Systems LLC,Starter,Logistics & EXIM,North America,5958.36,2.48,2.33,5958.36,1,1,1,1.0,Dormant / Low-Value,18.48
+ACC-0025,Harbor Systems Corp.,Starter,E-Commerce,Europe,5897.52,67.07,4.79,5897.52,3,5,1,3.0,Need Attention,18.18
+ACC-0194,Quantum Distribution LLC,Starter,Wholesale,Europe,5891.16,61.43,4.75,5891.16,2,5,1,2.67,Dormant / Low-Value,17.88
+ACC-0312,Beacon Port Group,Starter,Wholesale,North America,5880.12,56.5,5.12,5880.12,1,5,1,2.33,Dormant / Low-Value,17.58
+ACC-0381,Meridian Logistics LLC,Starter,Manufacturing,Europe,5874.6,17.84,1.41,5874.6,1,1,1,1.0,Dormant / Low-Value,17.27
+ACC-0171,Ironclad Port Group,Starter,Manufacturing,North America,5805.6,64.68,4.64,5805.6,2,5,1,2.67,Dormant / Low-Value,16.97
+ACC-0471,Delta Freightline Group,Starter,Wholesale,North America,5764.2,78.96,3.86,5764.2,5,2,1,2.67,Potential Loyalists,16.67
+ACC-0048,Harbor Freightline Ltd.,Starter,SaaS,Europe,5759.28,57.27,3.92,5759.28,1,2,1,1.33,Dormant / Low-Value,16.36
+ACC-0062,Beacon Port Ltd.,Starter,E-Commerce,Europe,5685.24,63.29,4.11,5685.24,2,3,1,2.0,Dormant / Low-Value,16.06
+ACC-0351,Boreal Global LLC,Starter,SaaS,North America,5598.6,28.5,1.73,5598.6,1,1,1,1.0,Dormant / Low-Value,15.76
+ACC-0239,Apex Manufacturing Corp.,Starter,Logistics & EXIM,Europe,5588.88,60.04,4.52,5588.88,2,4,1,2.33,Dormant / Low-Value,15.45
+ACC-0262,Beacon Warehousing Group,Starter,Manufacturing,North America,5584.44,66.21,4.0,5584.44,3,3,1,2.33,Need Attention,15.15
+ACC-0393,Boreal Freight LLC,Starter,Logistics & EXIM,Europe,5548.8,74.78,3.71,5548.8,5,2,1,2.67,Potential Loyalists,14.85
+ACC-0007,Boreal Manufacturing Corp.,Starter,Wholesale,Europe,5500.92,54.13,4.24,5500.92,1,3,1,1.67,Dormant / Low-Value,14.55
+ACC-0268,Apex Fulfillment Corp.,Starter,Wholesale,North America,5487.36,28.53,1.97,5487.36,1,1,1,1.0,Dormant / Low-Value,14.24
+ACC-0083,Cinder Ventures Group,Starter,Wholesale,North America,5406.24,75.4,4.51,5406.24,5,4,1,3.33,Potential Loyalists,13.94
+ACC-0450,Catalyst Cloud Corp.,Starter,Logistics & EXIM,APAC,5310.0,67.56,4.32,5310.0,3,4,1,2.67,Need Attention,13.64
+ACC-0421,Strata Freightline Corp.,Starter,SaaS,Europe,5283.36,59.7,4.44,5283.36,2,4,1,2.33,Dormant / Low-Value,13.33
+ACC-0150,Northstar Industries Inc.,Starter,Wholesale,APAC,5259.72,67.77,3.74,5259.72,3,2,1,2.0,Need Attention,13.03
+ACC-0256,Cobalt Port LLC,Starter,SaaS,Europe,5248.32,67.11,4.25,5248.32,3,3,1,2.33,Need Attention,12.73
+ACC-0133,Ironclad Ventures Ltd.,Starter,Logistics & EXIM,Europe,5179.44,66.23,3.22,5179.44,3,1,1,1.67,Need Attention,12.42
+ACC-0170,Cobalt Cargo Group,Starter,Logistics & EXIM,APAC,5133.96,77.28,3.98,5133.96,5,3,1,3.0,Potential Loyalists,12.12
+ACC-0444,Vertex Cloud Inc.,Starter,Logistics & EXIM,North America,5114.28,82.22,4.5,5114.28,5,4,1,3.33,Potential Loyalists,11.82
+ACC-0128,Strata Cargo Inc.,Starter,SaaS,North America,5003.76,72.67,4.22,5003.76,4,3,1,2.67,Potential Loyalists,11.52
+ACC-0484,Delta Systems Corp.,Starter,Logistics & EXIM,North America,4849.44,61.23,3.64,4849.44,2,2,1,1.67,Dormant / Low-Value,11.21
+ACC-0386,Boreal Port Corp.,Starter,Logistics & EXIM,North America,4800.24,71.03,4.85,4800.24,4,5,1,3.33,Potential Loyalists,10.91
+ACC-0240,Delta Industries Inc.,Starter,Logistics & EXIM,Europe,4796.88,72.75,3.64,4796.88,4,2,1,2.33,Potential Loyalists,10.61
+ACC-0092,Frontier Logistics Corp.,Starter,E-Commerce,North America,4718.88,70.9,4.85,4718.88,4,5,1,3.33,Potential Loyalists,10.3
+ACC-0259,Anchor Fulfillment Ltd.,Starter,E-Commerce,APAC,4717.68,65.67,3.79,4717.68,3,2,1,2.0,Need Attention,10.0
+ACC-0108,Ironclad Cloud Ltd.,Starter,Manufacturing,North America,4692.72,66.08,4.69,4692.72,3,5,1,3.0,Need Attention,9.7
+ACC-0160,Solstice Supply LLC,Starter,SaaS,North America,4684.92,67.76,4.2,4684.92,3,3,1,2.33,Need Attention,9.39
+ACC-0069,Redwood Analytics Ltd.,Starter,Logistics & EXIM,North America,4669.08,46.51,4.52,4669.08,1,4,1,2.0,Dormant / Low-Value,9.09
+ACC-0426,Atlas Fulfillment Ltd.,Starter,Manufacturing,North America,4663.8,59.37,3.78,4663.8,2,2,1,1.67,Dormant / Low-Value,8.79
+ACC-0061,Northstar Warehousing Ltd.,Starter,Wholesale,APAC,4654.56,66.91,3.68,4654.56,3,2,1,2.0,Need Attention,8.48
+ACC-0200,Helios Fulfillment LLC,Starter,SaaS,Europe,4650.48,73.31,3.97,4650.48,5,3,1,3.0,Potential Loyalists,8.18
+ACC-0445,Delta Warehousing Ltd.,Starter,Logistics & EXIM,APAC,4584.48,63.46,4.13,4584.48,2,3,1,2.0,Dormant / Low-Value,7.88
+ACC-0183,Meridian Global LLC,Starter,Logistics & EXIM,Europe,4525.44,67.84,4.53,4525.44,3,4,1,2.67,Need Attention,7.58
+ACC-0039,Vanguard Port LLC,Starter,Manufacturing,APAC,4523.28,53.06,4.35,4523.28,1,4,1,2.0,Dormant / Low-Value,7.27
+ACC-0176,Strata Analytics LLC,Starter,SaaS,APAC,4505.64,63.5,4.42,4505.64,2,4,1,2.33,Dormant / Low-Value,6.97
+ACC-0385,Catalyst Global Ltd.,Starter,Wholesale,North America,4483.44,61.64,5.29,4483.44,2,5,1,2.67,Dormant / Low-Value,6.67
+ACC-0378,Beacon Distribution Corp.,Starter,Wholesale,North America,4472.76,78.18,3.48,4472.76,5,1,1,2.33,Potential Loyalists,6.36
+ACC-0095,Beacon Trade Corp.,Starter,E-Commerce,APAC,4453.92,64.81,4.88,4453.92,2,5,1,2.67,Dormant / Low-Value,6.06
+ACC-0248,Catalyst Port LLC,Starter,Logistics & EXIM,Europe,4345.2,35.47,3.81,4345.2,1,2,1,1.33,Dormant / Low-Value,5.76
+ACC-0288,Pacific Industries Corp.,Starter,Manufacturing,Europe,4339.8,20.42,2.26,4339.8,1,1,1,1.0,Dormant / Low-Value,5.45
+ACC-0432,Pacific Maritime Group,Starter,E-Commerce,Europe,4294.92,74.35,3.45,4294.92,5,1,1,2.33,Potential Loyalists,5.15
+ACC-0234,Atlas Fulfillment Inc.,Starter,E-Commerce,North America,4276.56,-3.68,1.76,4276.56,1,1,1,1.0,Dormant / Low-Value,4.85
+ACC-0119,Kestrel Industries Inc.,Starter,Manufacturing,APAC,4226.88,65.54,3.72,4226.88,3,2,1,2.0,Need Attention,4.55
+ACC-0093,Solstice Ventures Group,Starter,Manufacturing,APAC,4013.76,74.1,3.89,4013.76,5,2,1,2.67,Potential Loyalists,4.24
+ACC-0165,Vertex Maritime Group,Starter,Logistics & EXIM,APAC,3974.52,75.59,4.56,3974.52,5,4,1,3.33,Potential Loyalists,3.94
+ACC-0229,Solstice Trade LLC,Starter,Wholesale,North America,3834.0,21.26,2.0,3834.0,1,1,1,1.0,Dormant / Low-Value,3.64
+ACC-0126,Cobalt Freight Ltd.,Starter,E-Commerce,Europe,3710.16,72.63,4.89,3710.16,4,5,1,3.33,Potential Loyalists,3.33
+ACC-0391,Frontier Analytics Group,Starter,Wholesale,North America,3626.4,64.38,4.22,3626.4,2,3,1,2.0,Dormant / Low-Value,3.03
+ACC-0136,Vanguard Fulfillment Inc.,Starter,Manufacturing,North America,3622.2,68.41,3.94,3622.2,3,3,1,2.33,Need Attention,2.73
+ACC-0292,Cobalt Manufacturing Ltd.,Starter,E-Commerce,North America,3490.8,69.84,4.14,3490.8,4,3,1,2.67,Potential Loyalists,2.42
+ACC-0201,Helios Analytics Corp.,Starter,E-Commerce,APAC,3480.36,57.96,4.44,3480.36,2,4,1,2.33,Dormant / Low-Value,2.12
+ACC-0244,Ironclad Warehousing LLC,Starter,Logistics & EXIM,APAC,3444.84,76.33,4.52,3444.84,5,4,1,3.33,Potential Loyalists,1.82
+ACC-0315,Frontier Trade LLC,Starter,Logistics & EXIM,APAC,3348.0,68.66,4.14,3348.0,3,3,1,2.33,Need Attention,1.52
+ACC-0209,Kestrel Manufacturing Inc.,Starter,Manufacturing,APAC,3341.04,82.15,4.17,3341.04,5,3,1,3.0,Potential Loyalists,1.21
+ACC-0305,Kestrel Cargo Group,Starter,SaaS,Europe,3281.64,65.43,4.17,3281.64,3,3,1,2.33,Need Attention,0.91
+ACC-0283,Northstar Supply Corp.,Starter,Manufacturing,North America,3172.32,28.79,1.66,3172.32,1,1,1,1.0,Dormant / Low-Value,0.61
+ACC-0462,Apex Warehousing Group,Starter,E-Commerce,North America,3113.28,75.55,4.61,3113.28,5,5,1,3.67,Potential Loyalists,0.3
+ACC-0110,Beacon Commerce LLC,Starter,Logistics & EXIM,North America,2938.8,49.21,4.65,2938.8,1,5,1,2.33,Dormant / Low-Value,0.0

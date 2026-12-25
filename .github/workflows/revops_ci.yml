@@ -1,0 +1,64 @@
+name: RevOps CI/CD Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-audit-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install full pipeline dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-dev.txt
+
+      - name: Syntax check all Python modules
+        run: |
+          python -m py_compile app.py src/*.py tests/*.py
+
+      - name: Generate deterministic data and audit 6 planted signals
+        run: |
+          python src/generate_data.py --seed 42 --audit
+
+      - name: Execute DuckDB SQL layer, Tableau CSV exports & charts
+        run: |
+          python src/run_sql_analytics.py
+
+      - name: Train leakage-free churn models & compute SHAP drivers
+        run: |
+          python src/train_churn_model.py
+
+      - name: Parse offline competitor HTML snapshots & positioning chart
+        run: |
+          python src/competitive_intel.py --mode offline
+
+      - name: Generate 6-slide landscape Executive Deck PDF
+        run: |
+          python src/generate_executive_deck.py
+
+      - name: Run full pytest verification suite (11 gates)
+        run: |
+          pytest tests/test_revops.py -v
+
+      - name: Upload Executive Deck PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: revops-executive-deck-pdf
+          path: reports/revops_executive_deck.pdf
+          retention-days: 30

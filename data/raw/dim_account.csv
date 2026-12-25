@@ -1,0 +1,501 @@
+account_id,account_name,segment,industry,region,signup_month,initial_mrr_usd,owner_rep_id,owner_rep_name,contract_term_months
+ACC-0001,Vertex Warehousing Group,Growth,Logistics & EXIM,Europe,2024-01-01,2882.24,REP-03,Priya Nair,24
+ACC-0002,Frontier Freight Inc.,Enterprise,Manufacturing,APAC,2024-10-01,5713.37,REP-11,Amara Okafor,24
+ACC-0003,Strata Ventures Corp.,Enterprise,Logistics & EXIM,North America,2024-08-01,11155.67,REP-07,Sophia Patel,12
+ACC-0004,Redwood Manufacturing Corp.,Growth,Logistics & EXIM,North America,2024-07-01,2708.18,REP-12,Lucas Novak,12
+ACC-0005,Cinder Freightline LLC,Growth,E-Commerce,APAC,2024-01-01,2497.19,REP-03,Priya Nair,12
+ACC-0006,Summit Freight Ltd.,Growth,Manufacturing,Europe,2024-01-01,1719.48,REP-05,Hannah Brooks,12
+ACC-0007,Boreal Manufacturing Corp.,Starter,Wholesale,Europe,2024-01-01,308.47,REP-02,Marcus Chen,1
+ACC-0008,Apex Commerce Corp.,Enterprise,Manufacturing,North America,2024-01-01,9283.43,REP-05,Hannah Brooks,12
+ACC-0009,Cinder Supply Corp.,Growth,SaaS,North America,2024-01-01,1633.27,REP-07,Sophia Patel,12
+ACC-0010,Crest Trade LLC,Starter,Manufacturing,Europe,2024-01-01,593.42,REP-10,Ethan Morales,1
+ACC-0011,Vanguard Commerce Ltd.,Starter,E-Commerce,North America,2024-03-01,717.48,REP-05,Hannah Brooks,1
+ACC-0012,Northstar Maritime Inc.,Enterprise,E-Commerce,North America,2024-01-01,10768.97,REP-10,Ethan Morales,12
+ACC-0013,Summit Distribution Corp.,Starter,Manufacturing,Europe,2024-01-01,619.92,REP-08,Noah Takahashi,12
+ACC-0014,Vertex Manufacturing Inc.,Starter,Wholesale,Europe,2024-01-01,673.3,REP-04,David Alvarez,12
+ACC-0015,Ironclad Trade Ltd.,Starter,Manufacturing,APAC,2024-05-01,563.38,REP-11,Amara Okafor,1
+ACC-0016,Redwood Cloud Group,Starter,Logistics & EXIM,North America,2024-05-01,589.74,REP-06,Liam O'Connor,12
+ACC-0017,Ironclad Analytics Inc.,Starter,E-Commerce,North America,2024-01-01,749.11,REP-02,Marcus Chen,1
+ACC-0018,Pacific Cargo Ltd.,Growth,SaaS,APAC,2024-01-01,1322.61,REP-12,Lucas Novak,12
+ACC-0019,Harbor Trade Ltd.,Starter,Logistics & EXIM,North America,2024-03-01,309.51,REP-11,Amara Okafor,1
+ACC-0020,Vanguard Freight Corp.,Enterprise,Manufacturing,North America,2024-01-01,6965.85,REP-01,Elena Rostova,24
+ACC-0021,Apex Manufacturing LLC,Enterprise,Wholesale,North America,2024-01-01,5878.56,REP-11,Amara Okafor,12
+ACC-0022,Harbor Cloud Group,Starter,SaaS,Europe,2024-01-01,272.48,REP-12,Lucas Novak,12
+ACC-0023,Frontier Freightline Corp.,Starter,Wholesale,APAC,2024-05-01,596.75,REP-10,Ethan Morales,1
+ACC-0024,Strata Dynamics Corp.,Growth,E-Commerce,Europe,2024-01-01,1256.58,REP-04,David Alvarez,12
+ACC-0025,Harbor Systems Corp.,Starter,E-Commerce,Europe,2024-01-01,391.27,REP-08,Noah Takahashi,12
+ACC-0026,Kestrel Maritime Ltd.,Starter,Manufacturing,North America,2024-01-01,467.3,REP-07,Sophia Patel,12
+ACC-0027,Quantum Port Ltd.,Enterprise,Wholesale,North America,2024-01-01,6658.57,REP-08,Noah Takahashi,24
+ACC-0028,Cobalt Freightline LLC,Enterprise,Manufacturing,North America,2024-01-01,4905.41,REP-08,Noah Takahashi,24
+ACC-0029,Strata Maritime Corp.,Growth,SaaS,North America,2024-01-01,3161.51,REP-08,Noah Takahashi,12
+ACC-0030,Northstar Supply LLC,Starter,Manufacturing,North America,2024-01-01,482.61,REP-07,Sophia Patel,1
+ACC-0031,Catalyst Global Corp.,Growth,E-Commerce,North America,2024-01-01,2825.03,REP-09,Chloe Lindqvist,12
+ACC-0032,Frontier Systems Ltd.,Growth,SaaS,North America,2024-01-01,1643.91,REP-07,Sophia Patel,12
+ACC-0033,Vanguard Port Corp.,Starter,E-Commerce,Europe,2024-04-01,481.4,REP-01,Elena Rostova,12
+ACC-0034,Pacific Manufacturing Inc.,Growth,Wholesale,Europe,2024-10-01,2567.69,REP-01,Elena Rostova,12
+ACC-0035,Beacon Cargo Group,Starter,Manufacturing,North America,2024-04-01,574.91,REP-12,Lucas Novak,1
+ACC-0036,Solstice Warehousing Ltd.,Starter,E-Commerce,Europe,2024-01-01,435.86,REP-11,Amara Okafor,1
+ACC-0037,Crest Warehousing Inc.,Growth,Manufacturing,APAC,2024-01-01,2773.88,REP-08,Noah Takahashi,12
+ACC-0038,Beacon Cargo Inc.,Starter,Manufacturing,Europe,2024-01-01,469.12,REP-03,Priya Nair,1
+ACC-0039,Vanguard Port LLC,Starter,Manufacturing,APAC,2024-03-01,354.71,REP-10,Ethan Morales,12
+ACC-0040,Ironclad Industries LLC,Enterprise,Logistics & EXIM,North America,2024-01-01,6244.15,REP-02,Marcus Chen,12
+ACC-0041,Pacific Analytics Inc.,Enterprise,Logistics & EXIM,APAC,2024-01-01,10256.31,REP-05,Hannah Brooks,12
+ACC-0042,Vertex Trade Ltd.,Growth,E-Commerce,North America,2024-01-01,1960.47,REP-04,David Alvarez,12
+ACC-0043,Pacific Cloud Group,Enterprise,E-Commerce,North America,2024-01-01,10612.84,REP-01,Elena Rostova,12
+ACC-0044,Solstice Warehousing Corp.,Enterprise,E-Commerce,North America,2024-01-01,10185.27,REP-10,Ethan Morales,24
+ACC-0045,Strata Supply Corp.,Starter,Logistics & EXIM,North America,2024-01-01,580.43,REP-07,Sophia Patel,1
+ACC-0046,Pacific Trade Ltd.,Starter,Manufacturing,North America,2024-01-01,623.89,REP-04,David Alvarez,1
+ACC-0047,Solstice Supply Inc.,Starter,Logistics & EXIM,North America,2024-05-01,457.21,REP-07,Sophia Patel,1
+ACC-0048,Harbor Freightline Ltd.,Starter,SaaS,Europe,2024-01-01,408.86,REP-01,Elena Rostova,1
+ACC-0049,Ironclad Freightline Group,Growth,Wholesale,North America,2024-03-01,2029.7,REP-06,Liam O'Connor,12
+ACC-0050,Strata Analytics Corp.,Starter,Logistics & EXIM,North America,2024-09-01,455.22,REP-07,Sophia Patel,12
+ACC-0051,Cinder Manufacturing Inc.,Starter,E-Commerce,North America,2024-03-01,715.36,REP-05,Hannah Brooks,1
+ACC-0052,Beacon Freightline Ltd.,Starter,Logistics & EXIM,North America,2024-05-01,560.73,REP-10,Ethan Morales,1
+ACC-0053,Redwood Commerce Corp.,Starter,Manufacturing,North America,2024-08-01,260.13,REP-03,Priya Nair,1
+ACC-0054,Harbor Commerce LLC,Enterprise,Logistics & EXIM,North America,2024-01-01,5388.64,REP-02,Marcus Chen,12
+ACC-0055,Solstice Ventures Inc.,Starter,Manufacturing,North America,2024-08-01,387.29,REP-07,Sophia Patel,1
+ACC-0056,Cobalt Ventures Inc.,Starter,E-Commerce,Europe,2024-04-01,514.52,REP-11,Amara Okafor,1
+ACC-0057,Quantum Analytics Inc.,Starter,Wholesale,APAC,2024-01-01,330.93,REP-05,Hannah Brooks,1
+ACC-0058,Northstar Distribution Corp.,Growth,Logistics & EXIM,Europe,2024-04-01,2299.35,REP-01,Elena Rostova,12
+ACC-0059,Anchor Systems Group,Growth,E-Commerce,Europe,2024-01-01,2296.8,REP-12,Lucas Novak,12
+ACC-0060,Strata Industries Ltd.,Growth,SaaS,APAC,2024-05-01,1248.46,REP-06,Liam O'Connor,24
+ACC-0061,Northstar Warehousing Ltd.,Starter,Wholesale,APAC,2024-04-01,304.15,REP-03,Priya Nair,1
+ACC-0062,Beacon Port Ltd.,Starter,E-Commerce,Europe,2024-01-01,323.27,REP-08,Noah Takahashi,12
+ACC-0063,Pacific Maritime Inc.,Enterprise,Logistics & EXIM,APAC,2024-01-01,9132.45,REP-04,David Alvarez,24
+ACC-0064,Northstar Warehousing Group,Growth,E-Commerce,APAC,2024-10-01,3173.4,REP-12,Lucas Novak,1
+ACC-0065,Cobalt Dynamics Inc.,Growth,Manufacturing,APAC,2024-01-01,3149.0,REP-04,David Alvarez,12
+ACC-0066,Solstice Freight Inc.,Growth,Wholesale,North America,2024-01-01,2446.14,REP-07,Sophia Patel,12
+ACC-0067,Anchor Fulfillment Corp.,Growth,Manufacturing,North America,2024-01-01,1967.9,REP-07,Sophia Patel,24
+ACC-0068,Vertex Distribution Group,Starter,SaaS,North America,2024-01-01,324.61,REP-03,Priya Nair,12
+ACC-0069,Redwood Analytics Ltd.,Starter,Logistics & EXIM,North America,2024-01-01,439.56,REP-06,Liam O'Connor,12
+ACC-0070,Quantum Analytics Corp.,Growth,Manufacturing,Europe,2024-01-01,3135.81,REP-02,Marcus Chen,1
+ACC-0071,Apex Cargo Ltd.,Starter,Wholesale,North America,2024-01-01,711.43,REP-08,Noah Takahashi,12
+ACC-0072,Helios Analytics Inc.,Enterprise,E-Commerce,Europe,2024-01-01,9782.98,REP-10,Ethan Morales,12
+ACC-0073,Harbor Cargo Corp.,Growth,Manufacturing,Europe,2024-01-01,2266.77,REP-12,Lucas Novak,12
+ACC-0074,Cinder Systems Ltd.,Growth,Wholesale,APAC,2024-02-01,2112.49,REP-04,David Alvarez,12
+ACC-0075,Anchor Global LLC,Enterprise,SaaS,North America,2024-01-01,6330.89,REP-04,David Alvarez,24
+ACC-0076,Catalyst Manufacturing Ltd.,Growth,Manufacturing,North America,2024-07-01,1268.94,REP-07,Sophia Patel,12
+ACC-0077,Beacon Port Corp.,Enterprise,E-Commerce,APAC,2024-01-01,11995.43,REP-09,Chloe Lindqvist,12
+ACC-0078,Frontier Fulfillment Group,Growth,E-Commerce,APAC,2024-01-01,1522.09,REP-12,Lucas Novak,12
+ACC-0079,Pacific Dynamics Inc.,Enterprise,E-Commerce,APAC,2024-03-01,4949.93,REP-01,Elena Rostova,24
+ACC-0080,Delta Distribution LLC,Starter,Manufacturing,APAC,2024-03-01,592.0,REP-03,Priya Nair,12
+ACC-0081,Northstar Manufacturing Inc.,Growth,Logistics & EXIM,APAC,2024-03-01,1930.37,REP-04,David Alvarez,12
+ACC-0082,Redwood Logistics Group,Growth,Wholesale,North America,2024-01-01,2388.59,REP-04,David Alvarez,12
+ACC-0083,Cinder Ventures Group,Starter,Wholesale,North America,2024-08-01,531.57,REP-06,Liam O'Connor,12
+ACC-0084,Summit Analytics Corp.,Starter,SaaS,North America,2024-09-01,583.42,REP-11,Amara Okafor,1
+ACC-0085,Harbor Trade Corp.,Enterprise,Wholesale,Europe,2024-04-01,6911.88,REP-01,Elena Rostova,12
+ACC-0086,Summit Manufacturing Corp.,Growth,SaaS,APAC,2024-01-01,1689.25,REP-10,Ethan Morales,1
+ACC-0087,Helios Freight LLC,Starter,SaaS,North America,2024-01-01,743.31,REP-08,Noah Takahashi,1
+ACC-0088,Ironclad Cloud Group,Starter,SaaS,Europe,2024-01-01,657.44,REP-08,Noah Takahashi,1
+ACC-0089,Strata Analytics Ltd.,Starter,E-Commerce,North America,2024-01-01,391.8,REP-09,Chloe Lindqvist,1
+ACC-0090,Cobalt Systems Ltd.,Starter,Manufacturing,North America,2024-06-01,412.2,REP-02,Marcus Chen,12
+ACC-0091,Crest Distribution Group,Enterprise,Logistics & EXIM,North America,2024-01-01,11682.7,REP-09,Chloe Lindqvist,24
+ACC-0092,Frontier Logistics Corp.,Starter,E-Commerce,North America,2024-01-01,326.79,REP-03,Priya Nair,12
+ACC-0093,Solstice Ventures Group,Starter,Manufacturing,APAC,2024-04-01,323.97,REP-07,Sophia Patel,12
+ACC-0094,Cobalt Logistics Group,Growth,Logistics & EXIM,North America,2024-01-01,2235.76,REP-09,Chloe Lindqvist,12
+ACC-0095,Beacon Trade Corp.,Starter,E-Commerce,APAC,2024-01-01,328.51,REP-08,Noah Takahashi,1
+ACC-0096,Vertex Warehousing Ltd.,Starter,Manufacturing,Europe,2024-01-01,373.97,REP-04,David Alvarez,12
+ACC-0097,Vanguard Freight Inc.,Growth,Logistics & EXIM,North America,2024-02-01,2794.52,REP-05,Hannah Brooks,24
+ACC-0098,Anchor Freight Ltd.,Growth,SaaS,North America,2024-05-01,1401.52,REP-06,Liam O'Connor,12
+ACC-0099,Ironclad Supply Group,Enterprise,Wholesale,APAC,2024-01-01,6428.63,REP-01,Elena Rostova,12
+ACC-0100,Cinder Manufacturing Ltd.,Growth,Logistics & EXIM,North America,2024-01-01,1840.91,REP-09,Chloe Lindqvist,12
+ACC-0101,Quantum Maritime Corp.,Starter,Logistics & EXIM,APAC,2024-01-01,536.92,REP-02,Marcus Chen,1
+ACC-0102,Apex Cloud Corp.,Growth,Manufacturing,North America,2024-03-01,2138.27,REP-06,Liam O'Connor,12
+ACC-0103,Delta Logistics Inc.,Enterprise,SaaS,Europe,2024-01-01,5461.37,REP-08,Noah Takahashi,24
+ACC-0104,Vertex Global Corp.,Growth,SaaS,APAC,2024-01-01,2211.45,REP-01,Elena Rostova,24
+ACC-0105,Atlas Cargo Group,Enterprise,Logistics & EXIM,North America,2024-01-01,9404.29,REP-12,Lucas Novak,24
+ACC-0106,Vanguard Warehousing LLC,Growth,SaaS,North America,2024-09-01,2632.26,REP-05,Hannah Brooks,24
+ACC-0107,Delta Industries Ltd.,Enterprise,Logistics & EXIM,APAC,2024-04-01,9102.04,REP-01,Elena Rostova,12
+ACC-0108,Ironclad Cloud Ltd.,Starter,Manufacturing,North America,2024-05-01,299.75,REP-08,Noah Takahashi,12
+ACC-0109,Harbor Freight Corp.,Growth,Wholesale,North America,2024-04-01,1332.71,REP-07,Sophia Patel,12
+ACC-0110,Beacon Commerce LLC,Starter,Logistics & EXIM,North America,2024-01-01,280.35,REP-08,Noah Takahashi,1
+ACC-0111,Pacific Trade Corp.,Growth,Logistics & EXIM,North America,2024-01-01,1520.68,REP-10,Ethan Morales,12
+ACC-0112,Boreal Maritime Ltd.,Growth,Manufacturing,Europe,2024-01-01,2781.73,REP-06,Liam O'Connor,24
+ACC-0113,Harbor Commerce Group,Enterprise,E-Commerce,Europe,2024-01-01,6821.58,REP-10,Ethan Morales,12
+ACC-0114,Boreal Supply Group,Enterprise,Wholesale,North America,2024-10-01,8722.58,REP-05,Hannah Brooks,12
+ACC-0115,Redwood Supply Group,Starter,Wholesale,APAC,2024-01-01,577.56,REP-07,Sophia Patel,1
+ACC-0116,Quantum Global LLC,Growth,Logistics & EXIM,North America,2024-08-01,3158.49,REP-02,Marcus Chen,1
+ACC-0117,Quantum Global Inc.,Growth,Logistics & EXIM,North America,2024-04-01,2858.44,REP-08,Noah Takahashi,12
+ACC-0118,Beacon Cargo LLC,Starter,SaaS,Europe,2024-01-01,372.43,REP-04,David Alvarez,12
+ACC-0119,Kestrel Industries Inc.,Starter,Manufacturing,APAC,2024-05-01,292.24,REP-09,Chloe Lindqvist,12
+ACC-0120,Ironclad Distribution Group,Starter,Wholesale,North America,2024-01-01,544.99,REP-10,Ethan Morales,1
+ACC-0121,Anchor Analytics LLC,Growth,E-Commerce,North America,2024-01-01,1359.01,REP-11,Amara Okafor,12
+ACC-0122,Vertex Ventures Ltd.,Growth,Logistics & EXIM,Europe,2024-03-01,1785.87,REP-12,Lucas Novak,24
+ACC-0123,Anchor Dynamics Ltd.,Enterprise,SaaS,APAC,2024-01-01,10215.55,REP-02,Marcus Chen,24
+ACC-0124,Catalyst Freight Ltd.,Starter,Logistics & EXIM,North America,2024-01-01,389.3,REP-02,Marcus Chen,12
+ACC-0125,Crest Freight Inc.,Enterprise,Manufacturing,North America,2024-01-01,11611.11,REP-12,Lucas Novak,12
+ACC-0126,Cobalt Freight Ltd.,Starter,E-Commerce,Europe,2024-01-01,413.08,REP-05,Hannah Brooks,1
+ACC-0127,Cobalt Commerce Inc.,Growth,E-Commerce,North America,2024-01-01,1986.5,REP-01,Elena Rostova,12
+ACC-0128,Strata Cargo Inc.,Starter,SaaS,North America,2024-01-01,487.12,REP-04,David Alvarez,12
+ACC-0129,Ironclad Global LLC,Growth,E-Commerce,North America,2024-01-01,1828.31,REP-11,Amara Okafor,12
+ACC-0130,Strata Logistics LLC,Growth,Wholesale,North America,2024-02-01,1733.87,REP-05,Hannah Brooks,24
+ACC-0131,Boreal Global Ltd.,Enterprise,Wholesale,North America,2024-01-01,9018.13,REP-01,Elena Rostova,12
+ACC-0132,Cobalt Freightline Inc.,Enterprise,E-Commerce,APAC,2024-07-01,10424.29,REP-09,Chloe Lindqvist,12
+ACC-0133,Ironclad Ventures Ltd.,Starter,Logistics & EXIM,Europe,2024-01-01,376.95,REP-03,Priya Nair,1
+ACC-0134,Meridian Logistics Inc.,Starter,SaaS,Europe,2024-06-01,742.68,REP-05,Hannah Brooks,12
+ACC-0135,Crest Global Inc.,Starter,Wholesale,APAC,2024-01-01,558.89,REP-01,Elena Rostova,1
+ACC-0136,Vanguard Fulfillment Inc.,Starter,Manufacturing,North America,2024-02-01,342.16,REP-08,Noah Takahashi,12
+ACC-0137,Catalyst Manufacturing Group,Growth,Manufacturing,North America,2024-01-01,1959.44,REP-06,Liam O'Connor,24
+ACC-0138,Ironclad Dynamics Inc.,Growth,Manufacturing,APAC,2024-01-01,2729.45,REP-11,Amara Okafor,12
+ACC-0139,Kestrel Systems Group,Growth,Logistics & EXIM,North America,2024-01-01,2699.03,REP-05,Hannah Brooks,24
+ACC-0140,Boreal Manufacturing Group,Enterprise,E-Commerce,Europe,2024-01-01,7957.36,REP-03,Priya Nair,24
+ACC-0141,Boreal Trade Group,Growth,Manufacturing,Europe,2024-01-01,3037.33,REP-02,Marcus Chen,12
+ACC-0142,Delta Supply Ltd.,Growth,SaaS,North America,2024-01-01,2973.12,REP-03,Priya Nair,1
+ACC-0143,Beacon Freight Group,Starter,SaaS,North America,2024-01-01,574.22,REP-06,Liam O'Connor,12
+ACC-0144,Anchor Manufacturing LLC,Starter,SaaS,North America,2024-01-01,557.3,REP-02,Marcus Chen,1
+ACC-0145,Ironclad Freight Inc.,Growth,Manufacturing,North America,2024-02-01,2434.69,REP-05,Hannah Brooks,12
+ACC-0146,Strata Logistics Inc.,Enterprise,Manufacturing,North America,2024-01-01,6116.78,REP-11,Amara Okafor,12
+ACC-0147,Meridian Systems Ltd.,Starter,SaaS,North America,2024-01-01,548.89,REP-10,Ethan Morales,1
+ACC-0148,Beacon Trade LLC,Growth,SaaS,APAC,2024-02-01,1688.95,REP-08,Noah Takahashi,24
+ACC-0149,Cinder Trade Ltd.,Growth,E-Commerce,APAC,2024-03-01,1947.84,REP-11,Amara Okafor,12
+ACC-0150,Northstar Industries Inc.,Starter,Wholesale,APAC,2024-03-01,454.85,REP-10,Ethan Morales,1
+ACC-0151,Apex Port Ltd.,Starter,Logistics & EXIM,North America,2024-08-01,615.81,REP-08,Noah Takahashi,1
+ACC-0152,Frontier Commerce LLC,Enterprise,Wholesale,North America,2024-01-01,4621.93,REP-11,Amara Okafor,24
+ACC-0153,Pacific Warehousing Ltd.,Growth,Logistics & EXIM,North America,2024-01-01,2831.53,REP-02,Marcus Chen,12
+ACC-0154,Vertex Warehousing LLC,Starter,Logistics & EXIM,North America,2024-01-01,684.55,REP-10,Ethan Morales,12
+ACC-0155,Quantum Fulfillment Corp.,Enterprise,E-Commerce,APAC,2024-01-01,7031.17,REP-04,David Alvarez,24
+ACC-0156,Meridian Fulfillment Group,Starter,Logistics & EXIM,North America,2024-01-01,554.4,REP-09,Chloe Lindqvist,1
+ACC-0157,Pacific Industries LLC,Enterprise,Logistics & EXIM,North America,2024-02-01,6164.64,REP-11,Amara Okafor,12
+ACC-0158,Delta Manufacturing Corp.,Starter,Logistics & EXIM,APAC,2024-06-01,579.66,REP-06,Liam O'Connor,12
+ACC-0159,Quantum Fulfillment LLC,Growth,Manufacturing,North America,2024-04-01,2721.91,REP-02,Marcus Chen,12
+ACC-0160,Solstice Supply LLC,Starter,SaaS,North America,2024-01-01,352.63,REP-05,Hannah Brooks,1
+ACC-0161,Meridian Cargo Group,Starter,Logistics & EXIM,North America,2024-01-01,523.41,REP-05,Hannah Brooks,12
+ACC-0162,Anchor Commerce Corp.,Enterprise,E-Commerce,Europe,2024-02-01,11061.17,REP-12,Lucas Novak,24
+ACC-0163,Vanguard Industries Ltd.,Starter,SaaS,APAC,2024-01-01,675.13,REP-12,Lucas Novak,12
+ACC-0164,Cinder Warehousing Corp.,Starter,Logistics & EXIM,North America,2024-01-01,482.75,REP-07,Sophia Patel,1
+ACC-0165,Vertex Maritime Group,Starter,Logistics & EXIM,APAC,2024-01-01,291.78,REP-12,Lucas Novak,1
+ACC-0166,Kestrel Distribution Ltd.,Growth,Wholesale,APAC,2024-01-01,1715.37,REP-06,Liam O'Connor,12
+ACC-0167,Pacific Dynamics Group,Growth,SaaS,APAC,2024-02-01,3106.41,REP-05,Hannah Brooks,12
+ACC-0168,Cinder Analytics Inc.,Enterprise,E-Commerce,North America,2024-01-01,11695.34,REP-11,Amara Okafor,24
+ACC-0169,Delta Supply LLC,Starter,SaaS,North America,2024-01-01,570.47,REP-09,Chloe Lindqvist,12
+ACC-0170,Cobalt Cargo Group,Starter,Logistics & EXIM,APAC,2024-10-01,415.74,REP-07,Sophia Patel,12
+ACC-0171,Ironclad Port Group,Starter,Manufacturing,North America,2024-01-01,343.35,REP-06,Liam O'Connor,12
+ACC-0172,Pacific Trade Inc.,Growth,SaaS,Europe,2024-01-01,1803.59,REP-09,Chloe Lindqvist,12
+ACC-0173,Strata Systems LLC,Enterprise,Logistics & EXIM,Europe,2024-01-01,9833.72,REP-10,Ethan Morales,24
+ACC-0174,Helios Industries Inc.,Growth,SaaS,North America,2024-01-01,2102.6,REP-06,Liam O'Connor,12
+ACC-0175,Summit Freight LLC,Growth,E-Commerce,APAC,2024-01-01,1518.99,REP-01,Elena Rostova,12
+ACC-0176,Strata Analytics LLC,Starter,SaaS,APAC,2024-03-01,385.31,REP-02,Marcus Chen,1
+ACC-0177,Pacific Industries Ltd.,Enterprise,Manufacturing,Europe,2024-07-01,5716.35,REP-02,Marcus Chen,12
+ACC-0178,Catalyst Port Corp.,Growth,Manufacturing,North America,2024-03-01,1862.5,REP-06,Liam O'Connor,12
+ACC-0179,Vertex Port LLC,Starter,Logistics & EXIM,APAC,2024-03-01,345.21,REP-08,Noah Takahashi,1
+ACC-0180,Atlas Trade Group,Starter,Logistics & EXIM,Europe,2024-01-01,520.87,REP-10,Ethan Morales,1
+ACC-0181,Catalyst Maritime LLC,Starter,SaaS,Europe,2024-02-01,594.45,REP-03,Priya Nair,12
+ACC-0182,Strata Commerce Group,Starter,Logistics & EXIM,APAC,2024-01-01,463.4,REP-10,Ethan Morales,12
+ACC-0183,Meridian Global LLC,Starter,Logistics & EXIM,Europe,2024-09-01,299.16,REP-08,Noah Takahashi,1
+ACC-0184,Strata Freight Inc.,Starter,Logistics & EXIM,North America,2024-01-01,610.68,REP-01,Elena Rostova,12
+ACC-0185,Solstice Dynamics Inc.,Growth,Logistics & EXIM,North America,2024-04-01,2886.12,REP-05,Hannah Brooks,1
+ACC-0186,Meridian Warehousing LLC,Starter,SaaS,North America,2024-01-01,638.45,REP-04,David Alvarez,1
+ACC-0187,Cobalt Systems LLC,Starter,Manufacturing,Europe,2024-01-01,401.67,REP-11,Amara Okafor,1
+ACC-0188,Vanguard Industries Group,Enterprise,Wholesale,Europe,2024-03-01,11970.12,REP-12,Lucas Novak,12
+ACC-0189,Atlas Freightline Corp.,Growth,Logistics & EXIM,Europe,2024-01-01,2854.02,REP-10,Ethan Morales,12
+ACC-0190,Kestrel Freight Ltd.,Growth,E-Commerce,North America,2024-05-01,2670.16,REP-07,Sophia Patel,12
+ACC-0191,Strata Global LLC,Starter,Manufacturing,APAC,2024-01-01,679.22,REP-06,Liam O'Connor,1
+ACC-0192,Solstice Analytics LLC,Enterprise,Manufacturing,APAC,2024-01-01,4506.18,REP-04,David Alvarez,24
+ACC-0193,Boreal Cargo LLC,Starter,Wholesale,North America,2024-01-01,426.93,REP-10,Ethan Morales,1
+ACC-0194,Quantum Distribution LLC,Starter,Wholesale,Europe,2024-01-01,343.07,REP-02,Marcus Chen,1
+ACC-0195,Summit Fulfillment Inc.,Enterprise,Wholesale,Europe,2024-01-01,5026.75,REP-04,David Alvarez,12
+ACC-0196,Anchor Systems Ltd.,Growth,Logistics & EXIM,Europe,2024-01-01,3032.05,REP-02,Marcus Chen,12
+ACC-0197,Anchor Freightline Inc.,Growth,Logistics & EXIM,North America,2024-01-01,3164.46,REP-06,Liam O'Connor,24
+ACC-0198,Boreal Distribution Group,Growth,E-Commerce,APAC,2024-06-01,1485.14,REP-04,David Alvarez,12
+ACC-0199,Ironclad Logistics Group,Growth,Manufacturing,APAC,2024-01-01,2401.61,REP-03,Priya Nair,12
+ACC-0200,Helios Fulfillment LLC,Starter,SaaS,Europe,2024-02-01,298.1,REP-05,Hannah Brooks,1
+ACC-0201,Helios Analytics Corp.,Starter,E-Commerce,APAC,2024-01-01,288.32,REP-11,Amara Okafor,12
+ACC-0202,Summit Global Corp.,Starter,E-Commerce,APAC,2024-01-01,743.3,REP-07,Sophia Patel,12
+ACC-0203,Vertex Supply LLC,Starter,SaaS,North America,2024-01-01,605.38,REP-10,Ethan Morales,12
+ACC-0204,Harbor Global Inc.,Enterprise,SaaS,Europe,2024-01-01,9585.09,REP-11,Amara Okafor,12
+ACC-0205,Quantum Industries Corp.,Starter,Logistics & EXIM,North America,2024-01-01,683.5,REP-11,Amara Okafor,1
+ACC-0206,Quantum Freight Ltd.,Growth,Logistics & EXIM,APAC,2024-01-01,1208.73,REP-05,Hannah Brooks,12
+ACC-0207,Vertex Freightline Inc.,Growth,E-Commerce,North America,2024-01-01,3074.03,REP-11,Amara Okafor,12
+ACC-0208,Frontier Port Inc.,Growth,E-Commerce,North America,2024-06-01,2183.03,REP-11,Amara Okafor,12
+ACC-0209,Kestrel Manufacturing Inc.,Starter,Manufacturing,APAC,2024-02-01,278.85,REP-12,Lucas Novak,1
+ACC-0210,Ironclad Supply Corp.,Starter,Manufacturing,North America,2024-01-01,613.51,REP-05,Hannah Brooks,12
+ACC-0211,Beacon Cloud Inc.,Enterprise,SaaS,APAC,2024-01-01,5574.74,REP-03,Priya Nair,12
+ACC-0212,Vanguard Freight Group,Growth,SaaS,North America,2024-01-01,1590.06,REP-08,Noah Takahashi,1
+ACC-0213,Apex Ventures Ltd.,Growth,E-Commerce,APAC,2024-04-01,2306.86,REP-12,Lucas Novak,12
+ACC-0214,Meridian Ventures LLC,Enterprise,Manufacturing,APAC,2024-08-01,9359.08,REP-11,Amara Okafor,12
+ACC-0215,Atlas Analytics LLC,Growth,Manufacturing,North America,2024-01-01,2310.02,REP-07,Sophia Patel,1
+ACC-0216,Apex Commerce Inc.,Starter,E-Commerce,Europe,2024-01-01,327.15,REP-02,Marcus Chen,12
+ACC-0217,Catalyst Cloud Inc.,Growth,Manufacturing,North America,2024-04-01,2723.02,REP-06,Liam O'Connor,24
+ACC-0218,Cobalt Trade Inc.,Starter,E-Commerce,Europe,2024-02-01,708.34,REP-09,Chloe Lindqvist,12
+ACC-0219,Boreal Maritime LLC,Growth,E-Commerce,Europe,2024-01-01,3056.48,REP-07,Sophia Patel,12
+ACC-0220,Harbor Analytics Inc.,Enterprise,Logistics & EXIM,APAC,2024-01-01,4527.12,REP-05,Hannah Brooks,12
+ACC-0221,Catalyst Dynamics Ltd.,Growth,Logistics & EXIM,North America,2024-01-01,1418.97,REP-05,Hannah Brooks,1
+ACC-0222,Boreal Systems Ltd.,Starter,Logistics & EXIM,North America,2024-01-01,425.85,REP-01,Elena Rostova,12
+ACC-0223,Atlas Commerce Inc.,Starter,Wholesale,Europe,2024-01-01,645.32,REP-04,David Alvarez,12
+ACC-0224,Frontier Maritime Corp.,Enterprise,E-Commerce,Europe,2024-03-01,5598.27,REP-09,Chloe Lindqvist,24
+ACC-0225,Quantum Freightline LLC,Starter,Logistics & EXIM,Europe,2024-01-01,427.4,REP-03,Priya Nair,1
+ACC-0226,Cinder Freight Inc.,Starter,Wholesale,North America,2024-01-01,390.29,REP-12,Lucas Novak,1
+ACC-0227,Atlas Analytics Inc.,Starter,Manufacturing,North America,2024-01-01,387.12,REP-01,Elena Rostova,12
+ACC-0228,Cobalt Cargo Ltd.,Starter,Manufacturing,APAC,2024-01-01,629.96,REP-08,Noah Takahashi,12
+ACC-0229,Solstice Trade LLC,Starter,Wholesale,North America,2024-10-01,319.5,REP-06,Liam O'Connor,12
+ACC-0230,Meridian Cloud Corp.,Growth,Logistics & EXIM,North America,2024-01-01,2554.35,REP-10,Ethan Morales,12
+ACC-0231,Vertex Freight LLC,Starter,Logistics & EXIM,APAC,2024-09-01,574.05,REP-11,Amara Okafor,1
+ACC-0232,Catalyst Dynamics Group,Starter,E-Commerce,North America,2024-01-01,469.68,REP-07,Sophia Patel,1
+ACC-0233,Quantum Cargo Group,Starter,Logistics & EXIM,Europe,2024-01-01,509.15,REP-08,Noah Takahashi,1
+ACC-0234,Atlas Fulfillment Inc.,Starter,E-Commerce,North America,2024-03-01,332.13,REP-09,Chloe Lindqvist,1
+ACC-0235,Helios Manufacturing Group,Starter,Logistics & EXIM,APAC,2024-01-01,727.05,REP-07,Sophia Patel,1
+ACC-0236,Anchor Supply LLC,Growth,Logistics & EXIM,Europe,2024-02-01,1910.41,REP-03,Priya Nair,12
+ACC-0237,Frontier Distribution Corp.,Starter,Logistics & EXIM,APAC,2024-01-01,699.13,REP-06,Liam O'Connor,12
+ACC-0238,Cinder Maritime Corp.,Starter,Manufacturing,North America,2024-05-01,709.58,REP-03,Priya Nair,1
+ACC-0239,Apex Manufacturing Corp.,Starter,Logistics & EXIM,Europe,2024-01-01,307.42,REP-06,Liam O'Connor,12
+ACC-0240,Delta Industries Inc.,Starter,Logistics & EXIM,Europe,2024-01-01,422.77,REP-08,Noah Takahashi,12
+ACC-0241,Ironclad Logistics Inc.,Starter,Wholesale,North America,2024-01-01,689.71,REP-03,Priya Nair,1
+ACC-0242,Solstice Supply Ltd.,Starter,Manufacturing,North America,2024-01-01,735.68,REP-03,Priya Nair,12
+ACC-0243,Atlas Supply Corp.,Enterprise,Manufacturing,North America,2024-05-01,6531.9,REP-10,Ethan Morales,12
+ACC-0244,Ironclad Warehousing LLC,Starter,Logistics & EXIM,APAC,2024-01-01,268.66,REP-05,Hannah Brooks,12
+ACC-0245,Helios Systems LLC,Growth,Manufacturing,Europe,2024-01-01,1402.87,REP-03,Priya Nair,12
+ACC-0246,Anchor Dynamics Corp.,Growth,Manufacturing,Europe,2024-01-01,2330.63,REP-09,Chloe Lindqvist,1
+ACC-0247,Catalyst Commerce Ltd.,Starter,E-Commerce,Europe,2024-01-01,289.66,REP-09,Chloe Lindqvist,12
+ACC-0248,Catalyst Port LLC,Starter,Logistics & EXIM,Europe,2024-09-01,285.89,REP-10,Ethan Morales,1
+ACC-0249,Pacific Cargo Group,Growth,Wholesale,North America,2024-01-01,1877.39,REP-10,Ethan Morales,12
+ACC-0250,Harbor Supply Ltd.,Enterprise,Wholesale,North America,2024-01-01,5915.84,REP-12,Lucas Novak,24
+ACC-0251,Vanguard Systems Inc.,Starter,Logistics & EXIM,Europe,2024-10-01,725.77,REP-07,Sophia Patel,1
+ACC-0252,Northstar Ventures Group,Starter,Logistics & EXIM,North America,2024-01-01,729.84,REP-04,David Alvarez,12
+ACC-0253,Redwood Maritime LLC,Starter,Logistics & EXIM,APAC,2024-01-01,570.83,REP-11,Amara Okafor,12
+ACC-0254,Cinder Global LLC,Starter,E-Commerce,APAC,2024-09-01,602.06,REP-04,David Alvarez,12
+ACC-0255,Pacific Cloud Corp.,Growth,Logistics & EXIM,North America,2024-01-01,2166.94,REP-04,David Alvarez,12
+ACC-0256,Cobalt Port LLC,Starter,SaaS,Europe,2024-01-01,411.91,REP-10,Ethan Morales,1
+ACC-0257,Solstice Ventures Corp.,Starter,SaaS,North America,2024-01-01,582.32,REP-11,Amara Okafor,1
+ACC-0258,Ironclad Industries Ltd.,Enterprise,SaaS,APAC,2024-01-01,6567.26,REP-05,Hannah Brooks,12
+ACC-0259,Anchor Fulfillment Ltd.,Starter,E-Commerce,APAC,2024-01-01,345.36,REP-09,Chloe Lindqvist,12
+ACC-0260,Pacific Cargo Corp.,Starter,Wholesale,APAC,2024-01-01,564.24,REP-12,Lucas Novak,1
+ACC-0261,Delta Global Corp.,Growth,Logistics & EXIM,North America,2024-01-01,1380.34,REP-10,Ethan Morales,12
+ACC-0262,Beacon Warehousing Group,Starter,Manufacturing,North America,2024-01-01,426.37,REP-01,Elena Rostova,12
+ACC-0263,Catalyst Ventures Ltd.,Starter,Manufacturing,North America,2024-09-01,539.51,REP-08,Noah Takahashi,1
+ACC-0264,Redwood Freightline Corp.,Starter,Wholesale,North America,2024-01-01,493.49,REP-03,Priya Nair,12
+ACC-0265,Harbor Manufacturing Corp.,Enterprise,E-Commerce,North America,2024-08-01,10172.21,REP-11,Amara Okafor,12
+ACC-0266,Apex Warehousing Inc.,Starter,SaaS,North America,2024-01-01,489.61,REP-01,Elena Rostova,1
+ACC-0267,Boreal Logistics Corp.,Starter,Logistics & EXIM,APAC,2024-01-01,721.25,REP-12,Lucas Novak,1
+ACC-0268,Apex Fulfillment Corp.,Starter,Wholesale,North America,2024-01-01,377.97,REP-03,Priya Nair,12
+ACC-0269,Northstar Ventures Ltd.,Starter,E-Commerce,North America,2024-02-01,609.34,REP-06,Liam O'Connor,1
+ACC-0270,Ironclad Maritime Ltd.,Growth,E-Commerce,APAC,2024-01-01,1323.77,REP-03,Priya Nair,1
+ACC-0271,Apex Industries LLC,Starter,Wholesale,Europe,2024-01-01,549.81,REP-10,Ethan Morales,1
+ACC-0272,Helios Fulfillment Group,Growth,Manufacturing,Europe,2024-05-01,3066.78,REP-05,Hannah Brooks,24
+ACC-0273,Boreal Freightline Corp.,Growth,Manufacturing,Europe,2024-01-01,2292.11,REP-09,Chloe Lindqvist,12
+ACC-0274,Vertex Distribution Ltd.,Enterprise,E-Commerce,APAC,2024-07-01,6689.21,REP-01,Elena Rostova,12
+ACC-0275,Cinder Industries LLC,Starter,Logistics & EXIM,Europe,2024-04-01,618.73,REP-06,Liam O'Connor,1
+ACC-0276,Meridian Fulfillment Inc.,Enterprise,Manufacturing,Europe,2024-01-01,5141.68,REP-11,Amara Okafor,12
+ACC-0277,Northstar Systems Group,Growth,Logistics & EXIM,Europe,2024-10-01,1224.93,REP-12,Lucas Novak,12
+ACC-0278,Catalyst Dynamics Corp.,Starter,Logistics & EXIM,North America,2024-01-01,603.84,REP-03,Priya Nair,12
+ACC-0279,Redwood Systems Group,Growth,Wholesale,North America,2024-02-01,2408.61,REP-05,Hannah Brooks,24
+ACC-0280,Northstar Global Inc.,Enterprise,E-Commerce,North America,2024-01-01,7548.77,REP-05,Hannah Brooks,24
+ACC-0281,Catalyst Industries Corp.,Starter,Manufacturing,North America,2024-04-01,503.24,REP-07,Sophia Patel,1
+ACC-0282,Vanguard Systems LLC,Enterprise,Manufacturing,APAC,2024-01-01,11581.09,REP-07,Sophia Patel,12
+ACC-0283,Northstar Supply Corp.,Starter,Manufacturing,North America,2024-01-01,263.1,REP-02,Marcus Chen,1
+ACC-0284,Delta Ventures Ltd.,Growth,E-Commerce,North America,2024-01-01,1933.38,REP-10,Ethan Morales,12
+ACC-0285,Catalyst Cargo Group,Enterprise,Wholesale,North America,2024-01-01,8435.01,REP-03,Priya Nair,24
+ACC-0286,Vanguard Logistics LLC,Starter,Wholesale,APAC,2024-01-01,396.17,REP-04,David Alvarez,1
+ACC-0287,Catalyst Commerce Corp.,Growth,Manufacturing,North America,2024-08-01,1880.28,REP-11,Amara Okafor,24
+ACC-0288,Pacific Industries Corp.,Starter,Manufacturing,Europe,2024-03-01,328.8,REP-09,Chloe Lindqvist,1
+ACC-0289,Summit Port Group,Growth,Manufacturing,APAC,2024-01-01,2205.99,REP-05,Hannah Brooks,12
+ACC-0290,Beacon Manufacturing LLC,Growth,E-Commerce,North America,2024-01-01,2791.05,REP-11,Amara Okafor,12
+ACC-0291,Beacon Global Inc.,Starter,Manufacturing,Europe,2024-06-01,636.92,REP-05,Hannah Brooks,1
+ACC-0292,Cobalt Manufacturing Ltd.,Starter,E-Commerce,North America,2024-01-01,266.43,REP-07,Sophia Patel,1
+ACC-0293,Harbor Cloud Corp.,Starter,E-Commerce,North America,2024-04-01,269.36,REP-03,Priya Nair,1
+ACC-0294,Redwood Supply Corp.,Starter,Manufacturing,Europe,2024-02-01,497.75,REP-03,Priya Nair,1
+ACC-0295,Cinder Global Corp.,Starter,Manufacturing,APAC,2024-01-01,530.3,REP-06,Liam O'Connor,1
+ACC-0296,Helios Cloud Ltd.,Starter,Manufacturing,North America,2024-01-01,588.97,REP-07,Sophia Patel,12
+ACC-0297,Cobalt Distribution Group,Starter,Logistics & EXIM,Europe,2024-01-01,409.03,REP-10,Ethan Morales,1
+ACC-0298,Cobalt Global Inc.,Starter,Logistics & EXIM,North America,2024-05-01,542.57,REP-05,Hannah Brooks,12
+ACC-0299,Ironclad Maritime LLC,Growth,SaaS,Europe,2024-01-01,1829.4,REP-11,Amara Okafor,12
+ACC-0300,Vertex Ventures LLC,Growth,Manufacturing,Europe,2024-02-01,2588.09,REP-08,Noah Takahashi,12
+ACC-0301,Northstar Logistics Corp.,Growth,Logistics & EXIM,Europe,2024-08-01,1470.1,REP-01,Elena Rostova,12
+ACC-0302,Cobalt Maritime Ltd.,Starter,E-Commerce,Europe,2024-01-01,696.35,REP-09,Chloe Lindqvist,1
+ACC-0303,Apex Cloud Inc.,Enterprise,SaaS,North America,2024-01-01,10913.73,REP-07,Sophia Patel,12
+ACC-0304,Crest Freight Group,Growth,Logistics & EXIM,Europe,2024-08-01,2214.5,REP-05,Hannah Brooks,12
+ACC-0305,Kestrel Cargo Group,Starter,SaaS,Europe,2024-05-01,255.06,REP-06,Liam O'Connor,12
+ACC-0306,Catalyst Industries LLC,Starter,Wholesale,Europe,2024-01-01,477.46,REP-04,David Alvarez,12
+ACC-0307,Frontier Manufacturing Inc.,Growth,E-Commerce,North America,2024-01-01,1773.49,REP-08,Noah Takahashi,24
+ACC-0308,Beacon Industries Group,Starter,E-Commerce,North America,2024-06-01,711.19,REP-07,Sophia Patel,12
+ACC-0309,Boreal Cargo Inc.,Growth,Logistics & EXIM,North America,2024-01-01,1605.36,REP-06,Liam O'Connor,12
+ACC-0310,Beacon Systems Group,Enterprise,Wholesale,North America,2024-01-01,8617.34,REP-04,David Alvarez,24
+ACC-0311,Strata Distribution Group,Starter,Manufacturing,North America,2024-01-01,469.64,REP-05,Hannah Brooks,1
+ACC-0312,Beacon Port Group,Starter,Wholesale,North America,2024-01-01,319.14,REP-06,Liam O'Connor,12
+ACC-0313,Solstice Fulfillment Inc.,Enterprise,E-Commerce,Europe,2024-01-01,11805.82,REP-06,Liam O'Connor,12
+ACC-0314,Delta Fulfillment Corp.,Growth,Logistics & EXIM,North America,2024-01-01,2680.89,REP-04,David Alvarez,24
+ACC-0315,Frontier Trade LLC,Starter,Logistics & EXIM,APAC,2024-09-01,287.39,REP-07,Sophia Patel,1
+ACC-0316,Apex Supply LLC,Enterprise,SaaS,Europe,2024-05-01,9689.68,REP-03,Priya Nair,24
+ACC-0317,Crest Cloud Ltd.,Enterprise,E-Commerce,Europe,2024-01-01,5016.21,REP-07,Sophia Patel,24
+ACC-0318,Atlas Cloud Ltd.,Growth,Logistics & EXIM,North America,2024-06-01,2246.85,REP-02,Marcus Chen,24
+ACC-0319,Vanguard Ventures Ltd.,Growth,SaaS,Europe,2024-01-01,2955.98,REP-06,Liam O'Connor,24
+ACC-0320,Summit Supply Corp.,Starter,SaaS,Europe,2024-01-01,507.95,REP-10,Ethan Morales,1
+ACC-0321,Atlas Dynamics Corp.,Starter,E-Commerce,APAC,2024-01-01,502.99,REP-10,Ethan Morales,1
+ACC-0322,Summit Dynamics Corp.,Growth,Manufacturing,Europe,2024-01-01,2517.69,REP-09,Chloe Lindqvist,12
+ACC-0323,Quantum Trade Group,Starter,Logistics & EXIM,Europe,2024-01-01,505.59,REP-09,Chloe Lindqvist,1
+ACC-0324,Helios Industries LLC,Growth,SaaS,Europe,2024-01-01,1799.02,REP-01,Elena Rostova,12
+ACC-0325,Quantum Logistics Group,Enterprise,Manufacturing,Europe,2024-01-01,9150.24,REP-05,Hannah Brooks,24
+ACC-0326,Vertex Supply Ltd.,Starter,Wholesale,North America,2024-01-01,278.65,REP-08,Noah Takahashi,12
+ACC-0327,Kestrel Cloud Corp.,Growth,Manufacturing,Europe,2024-08-01,2921.54,REP-10,Ethan Morales,12
+ACC-0328,Helios Maritime LLC,Starter,E-Commerce,Europe,2024-01-01,579.5,REP-07,Sophia Patel,1
+ACC-0329,Strata Logistics Group,Enterprise,Manufacturing,APAC,2024-07-01,5656.43,REP-11,Amara Okafor,12
+ACC-0330,Beacon Trade Ltd.,Starter,Logistics & EXIM,Europe,2024-03-01,293.18,REP-04,David Alvarez,12
+ACC-0331,Beacon Industries Ltd.,Growth,SaaS,North America,2024-01-01,3048.58,REP-02,Marcus Chen,24
+ACC-0332,Anchor Freight LLC,Growth,E-Commerce,APAC,2024-07-01,2325.06,REP-02,Marcus Chen,12
+ACC-0333,Beacon Freight Corp.,Starter,E-Commerce,North America,2024-10-01,742.3,REP-07,Sophia Patel,1
+ACC-0334,Quantum Dynamics LLC,Growth,Wholesale,North America,2024-01-01,1351.9,REP-08,Noah Takahashi,12
+ACC-0335,Apex Port Group,Growth,Wholesale,North America,2024-04-01,1857.57,REP-04,David Alvarez,12
+ACC-0336,Atlas Logistics Corp.,Growth,SaaS,North America,2024-09-01,1214.17,REP-10,Ethan Morales,12
+ACC-0337,Ironclad Trade Group,Growth,Logistics & EXIM,North America,2024-01-01,1728.07,REP-09,Chloe Lindqvist,12
+ACC-0338,Summit Cloud LLC,Enterprise,E-Commerce,North America,2024-03-01,4803.24,REP-05,Hannah Brooks,12
+ACC-0339,Harbor Cargo Inc.,Starter,Wholesale,Europe,2024-03-01,689.48,REP-03,Priya Nair,1
+ACC-0340,Summit Freight Corp.,Growth,Manufacturing,Europe,2024-09-01,2558.15,REP-09,Chloe Lindqvist,12
+ACC-0341,Frontier Industries Ltd.,Starter,Logistics & EXIM,North America,2024-03-01,414.05,REP-09,Chloe Lindqvist,12
+ACC-0342,Strata Trade Inc.,Growth,SaaS,Europe,2024-01-01,2583.76,REP-03,Priya Nair,12
+ACC-0343,Vertex Supply Group,Growth,E-Commerce,North America,2024-04-01,1201.98,REP-04,David Alvarez,1
+ACC-0344,Crest Warehousing Ltd.,Starter,E-Commerce,APAC,2024-01-01,745.43,REP-06,Liam O'Connor,12
+ACC-0345,Cobalt Industries Inc.,Starter,Wholesale,North America,2024-05-01,718.78,REP-07,Sophia Patel,12
+ACC-0346,Redwood Maritime Corp.,Enterprise,E-Commerce,Europe,2024-04-01,4653.32,REP-02,Marcus Chen,24
+ACC-0347,Meridian Analytics Group,Starter,Manufacturing,North America,2024-01-01,475.57,REP-12,Lucas Novak,12
+ACC-0348,Delta Fulfillment Group,Growth,Manufacturing,Europe,2024-01-01,1213.43,REP-05,Hannah Brooks,12
+ACC-0349,Catalyst Fulfillment Inc.,Starter,Manufacturing,North America,2024-01-01,625.66,REP-05,Hannah Brooks,12
+ACC-0350,Harbor Distribution LLC,Enterprise,Logistics & EXIM,Europe,2024-05-01,9147.86,REP-01,Elena Rostova,12
+ACC-0351,Boreal Global LLC,Starter,SaaS,North America,2024-04-01,405.18,REP-11,Amara Okafor,12
+ACC-0352,Kestrel Ventures Ltd.,Starter,SaaS,APAC,2024-10-01,469.61,REP-03,Priya Nair,1
+ACC-0353,Cinder Cloud Inc.,Enterprise,Manufacturing,Europe,2024-01-01,8642.5,REP-12,Lucas Novak,12
+ACC-0354,Anchor Cloud Group,Enterprise,Manufacturing,Europe,2024-01-01,8645.04,REP-06,Liam O'Connor,12
+ACC-0355,Catalyst Industries Ltd.,Starter,Wholesale,APAC,2024-01-01,663.36,REP-11,Amara Okafor,12
+ACC-0356,Solstice Manufacturing Corp.,Starter,Logistics & EXIM,APAC,2024-01-01,716.06,REP-03,Priya Nair,12
+ACC-0357,Delta Global LLC,Growth,E-Commerce,North America,2024-08-01,2084.3,REP-02,Marcus Chen,12
+ACC-0358,Harbor Industries Group,Enterprise,Manufacturing,North America,2024-06-01,10787.43,REP-10,Ethan Morales,24
+ACC-0359,Apex Freightline Group,Starter,SaaS,North America,2024-01-01,599.99,REP-10,Ethan Morales,12
+ACC-0360,Redwood Logistics Ltd.,Growth,Logistics & EXIM,North America,2024-10-01,2552.79,REP-07,Sophia Patel,12
+ACC-0361,Strata Distribution LLC,Growth,E-Commerce,Europe,2024-03-01,1617.29,REP-01,Elena Rostova,12
+ACC-0362,Harbor Trade Group,Growth,Manufacturing,APAC,2024-01-01,2376.54,REP-12,Lucas Novak,1
+ACC-0363,Summit Analytics Group,Growth,E-Commerce,APAC,2024-01-01,2911.93,REP-05,Hannah Brooks,12
+ACC-0364,Strata Cloud Inc.,Growth,Logistics & EXIM,Europe,2024-01-01,1458.27,REP-12,Lucas Novak,24
+ACC-0365,Kestrel Freight Group,Starter,Manufacturing,Europe,2024-01-01,608.53,REP-11,Amara Okafor,12
+ACC-0366,Frontier Ventures Corp.,Enterprise,E-Commerce,APAC,2024-01-01,7440.32,REP-11,Amara Okafor,24
+ACC-0367,Solstice Freightline Ltd.,Enterprise,Logistics & EXIM,APAC,2024-01-01,7605.21,REP-09,Chloe Lindqvist,24
+ACC-0368,Quantum Warehousing Group,Growth,Logistics & EXIM,North America,2024-01-01,1201.28,REP-09,Chloe Lindqvist,12
+ACC-0369,Summit Manufacturing LLC,Starter,Logistics & EXIM,Europe,2024-06-01,609.09,REP-07,Sophia Patel,12
+ACC-0370,Harbor Port Ltd.,Starter,Manufacturing,APAC,2024-01-01,498.28,REP-01,Elena Rostova,12
+ACC-0371,Ironclad Systems Ltd.,Growth,Logistics & EXIM,North America,2024-01-01,2562.75,REP-05,Hannah Brooks,12
+ACC-0372,Atlas Freightline Group,Starter,Wholesale,North America,2024-01-01,729.54,REP-09,Chloe Lindqvist,12
+ACC-0373,Apex Trade Inc.,Enterprise,Manufacturing,APAC,2024-01-01,11909.54,REP-10,Ethan Morales,24
+ACC-0374,Meridian Trade Group,Starter,SaaS,APAC,2024-01-01,709.45,REP-07,Sophia Patel,12
+ACC-0375,Cinder Manufacturing LLC,Growth,Wholesale,APAC,2024-01-01,2418.86,REP-09,Chloe Lindqvist,12
+ACC-0376,Vanguard Warehousing Inc.,Enterprise,Logistics & EXIM,APAC,2024-02-01,8575.14,REP-01,Elena Rostova,24
+ACC-0377,Vanguard Freight LLC,Starter,E-Commerce,North America,2024-01-01,510.43,REP-06,Liam O'Connor,12
+ACC-0378,Beacon Distribution Corp.,Starter,Wholesale,North America,2024-09-01,304.83,REP-07,Sophia Patel,1
+ACC-0379,Harbor Freightline LLC,Growth,E-Commerce,Europe,2024-08-01,2211.93,REP-11,Amara Okafor,12
+ACC-0380,Solstice Freight Ltd.,Growth,Manufacturing,Europe,2024-10-01,1417.17,REP-04,David Alvarez,12
+ACC-0381,Meridian Logistics LLC,Starter,Manufacturing,Europe,2024-01-01,668.81,REP-03,Priya Nair,1
+ACC-0382,Frontier Fulfillment Inc.,Growth,Logistics & EXIM,Europe,2024-01-01,1297.44,REP-05,Hannah Brooks,1
+ACC-0383,Ironclad Distribution Corp.,Enterprise,E-Commerce,North America,2024-01-01,8051.07,REP-03,Priya Nair,12
+ACC-0384,Cinder Freight Ltd.,Starter,Wholesale,Europe,2024-01-01,602.56,REP-07,Sophia Patel,12
+ACC-0385,Catalyst Global Ltd.,Starter,Wholesale,North America,2024-04-01,364.15,REP-08,Noah Takahashi,12
+ACC-0386,Boreal Port Corp.,Starter,Logistics & EXIM,North America,2024-01-01,327.22,REP-10,Ethan Morales,1
+ACC-0387,Meridian Systems Inc.,Starter,SaaS,North America,2024-04-01,694.4,REP-12,Lucas Novak,1
+ACC-0388,Vanguard Manufacturing Corp.,Starter,Manufacturing,North America,2024-04-01,692.94,REP-01,Elena Rostova,1
+ACC-0389,Crest Cargo Inc.,Starter,Wholesale,APAC,2024-01-01,415.01,REP-03,Priya Nair,1
+ACC-0390,Catalyst Commerce Inc.,Growth,Logistics & EXIM,North America,2024-01-01,2160.16,REP-04,David Alvarez,24
+ACC-0391,Frontier Analytics Group,Starter,Wholesale,North America,2024-01-01,307.22,REP-03,Priya Nair,12
+ACC-0392,Cinder Industries Ltd.,Enterprise,SaaS,Europe,2024-07-01,10977.62,REP-10,Ethan Morales,24
+ACC-0393,Boreal Freight LLC,Starter,Logistics & EXIM,Europe,2024-01-01,422.02,REP-02,Marcus Chen,1
+ACC-0394,Quantum Systems LLC,Starter,Logistics & EXIM,North America,2024-10-01,396.23,REP-01,Elena Rostova,12
+ACC-0395,Ironclad Freightline LLC,Growth,SaaS,North America,2024-01-01,2196.56,REP-11,Amara Okafor,24
+ACC-0396,Apex Analytics LLC,Enterprise,Logistics & EXIM,North America,2024-01-01,9170.19,REP-12,Lucas Novak,12
+ACC-0397,Frontier Port Ltd.,Starter,E-Commerce,Europe,2024-04-01,605.53,REP-03,Priya Nair,1
+ACC-0398,Vanguard Manufacturing Inc.,Starter,Wholesale,North America,2024-01-01,702.25,REP-04,David Alvarez,1
+ACC-0399,Cobalt Dynamics Ltd.,Starter,E-Commerce,North America,2024-01-01,736.67,REP-07,Sophia Patel,12
+ACC-0400,Vertex Logistics Inc.,Growth,Manufacturing,North America,2024-02-01,2921.47,REP-07,Sophia Patel,12
+ACC-0401,Vertex Freightline Group,Starter,Manufacturing,Europe,2024-08-01,668.6,REP-12,Lucas Novak,1
+ACC-0402,Kestrel Industries Ltd.,Starter,Logistics & EXIM,North America,2024-07-01,630.97,REP-05,Hannah Brooks,1
+ACC-0403,Catalyst Supply Ltd.,Starter,Wholesale,APAC,2024-02-01,403.53,REP-01,Elena Rostova,1
+ACC-0404,Northstar Freight Corp.,Growth,Manufacturing,North America,2024-01-01,1844.64,REP-06,Liam O'Connor,12
+ACC-0405,Boreal Trade LLC,Enterprise,Logistics & EXIM,Europe,2024-10-01,10650.79,REP-07,Sophia Patel,12
+ACC-0406,Vanguard Freight Ltd.,Growth,Manufacturing,North America,2024-01-01,2690.56,REP-07,Sophia Patel,1
+ACC-0407,Cinder Ventures LLC,Growth,Wholesale,North America,2024-01-01,2731.48,REP-07,Sophia Patel,12
+ACC-0408,Crest Global LLC,Starter,Logistics & EXIM,North America,2024-02-01,450.85,REP-12,Lucas Novak,12
+ACC-0409,Catalyst Trade Ltd.,Starter,Wholesale,APAC,2024-08-01,707.57,REP-10,Ethan Morales,12
+ACC-0410,Harbor Systems Group,Starter,SaaS,APAC,2024-02-01,445.22,REP-04,David Alvarez,1
+ACC-0411,Catalyst Systems Corp.,Growth,SaaS,North America,2024-05-01,2758.72,REP-05,Hannah Brooks,12
+ACC-0412,Anchor Industries Group,Enterprise,Wholesale,North America,2024-09-01,10529.12,REP-09,Chloe Lindqvist,12
+ACC-0413,Harbor Dynamics LLC,Enterprise,SaaS,APAC,2024-02-01,10544.93,REP-05,Hannah Brooks,12
+ACC-0414,Beacon Supply Ltd.,Enterprise,Wholesale,Europe,2024-01-01,4832.98,REP-06,Liam O'Connor,24
+ACC-0415,Helios Ventures Ltd.,Enterprise,Logistics & EXIM,North America,2024-02-01,11020.93,REP-03,Priya Nair,24
+ACC-0416,Beacon Systems Inc.,Enterprise,SaaS,North America,2024-01-01,11634.6,REP-04,David Alvarez,12
+ACC-0417,Summit Fulfillment Ltd.,Starter,E-Commerce,Europe,2024-01-01,393.42,REP-09,Chloe Lindqvist,1
+ACC-0418,Meridian Dynamics Group,Starter,E-Commerce,Europe,2024-01-01,500.6,REP-11,Amara Okafor,1
+ACC-0419,Harbor Analytics Corp.,Starter,Wholesale,Europe,2024-01-01,717.78,REP-10,Ethan Morales,1
+ACC-0420,Vanguard Analytics Group,Growth,Wholesale,APAC,2024-02-01,1486.39,REP-04,David Alvarez,12
+ACC-0421,Strata Freightline Corp.,Starter,SaaS,Europe,2024-01-01,349.48,REP-02,Marcus Chen,1
+ACC-0422,Pacific Fulfillment Inc.,Enterprise,E-Commerce,North America,2024-01-01,9420.36,REP-02,Marcus Chen,12
+ACC-0423,Ironclad Supply LLC,Growth,Manufacturing,North America,2024-04-01,2430.05,REP-05,Hannah Brooks,24
+ACC-0424,Atlas Fulfillment Group,Growth,Manufacturing,North America,2024-04-01,2405.11,REP-07,Sophia Patel,12
+ACC-0425,Ironclad Warehousing Inc.,Starter,Manufacturing,North America,2024-01-01,432.75,REP-11,Amara Okafor,1
+ACC-0426,Atlas Fulfillment Ltd.,Starter,Manufacturing,North America,2024-01-01,410.29,REP-11,Amara Okafor,12
+ACC-0427,Beacon Cargo Ltd.,Starter,Logistics & EXIM,North America,2024-01-01,560.91,REP-01,Elena Rostova,1
+ACC-0428,Solstice Freightline LLC,Enterprise,Logistics & EXIM,Europe,2024-05-01,7881.86,REP-09,Chloe Lindqvist,24
+ACC-0429,Anchor Fulfillment Group,Growth,SaaS,North America,2024-02-01,2536.89,REP-04,David Alvarez,12
+ACC-0430,Boreal Manufacturing Inc.,Growth,Manufacturing,North America,2024-04-01,2970.33,REP-03,Priya Nair,12
+ACC-0431,Pacific Freight LLC,Starter,Wholesale,Europe,2024-01-01,571.36,REP-07,Sophia Patel,1
+ACC-0432,Pacific Maritime Group,Starter,E-Commerce,Europe,2024-01-01,303.19,REP-01,Elena Rostova,12
+ACC-0433,Strata Freight Corp.,Starter,Logistics & EXIM,Europe,2024-01-01,549.43,REP-05,Hannah Brooks,1
+ACC-0434,Redwood Dynamics Corp.,Growth,Logistics & EXIM,APAC,2024-01-01,2378.04,REP-07,Sophia Patel,1
+ACC-0435,Quantum Warehousing LLC,Growth,Logistics & EXIM,Europe,2024-01-01,2844.25,REP-04,David Alvarez,12
+ACC-0436,Delta Port LLC,Starter,Wholesale,North America,2024-06-01,652.27,REP-08,Noah Takahashi,1
+ACC-0437,Harbor Cloud Ltd.,Enterprise,Logistics & EXIM,North America,2024-02-01,6574.29,REP-06,Liam O'Connor,12
+ACC-0438,Cinder Freight Group,Starter,E-Commerce,Europe,2024-01-01,657.92,REP-10,Ethan Morales,1
+ACC-0439,Solstice Logistics Ltd.,Enterprise,Wholesale,North America,2024-01-01,4888.54,REP-03,Priya Nair,24
+ACC-0440,Strata Maritime Group,Starter,Wholesale,North America,2024-01-01,425.02,REP-01,Elena Rostova,1
+ACC-0441,Vertex Industries Ltd.,Starter,Logistics & EXIM,North America,2024-05-01,373.53,REP-07,Sophia Patel,12
+ACC-0442,Vanguard Manufacturing Group,Enterprise,Logistics & EXIM,North America,2024-01-01,6729.97,REP-04,David Alvarez,12
+ACC-0443,Summit Maritime Ltd.,Starter,Logistics & EXIM,North America,2024-01-01,404.62,REP-09,Chloe Lindqvist,1
+ACC-0444,Vertex Cloud Inc.,Starter,Logistics & EXIM,North America,2024-01-01,408.83,REP-02,Marcus Chen,1
+ACC-0445,Delta Warehousing Ltd.,Starter,Logistics & EXIM,APAC,2024-01-01,329.27,REP-07,Sophia Patel,1
+ACC-0446,Delta Dynamics Ltd.,Starter,E-Commerce,APAC,2024-05-01,689.73,REP-12,Lucas Novak,1
+ACC-0447,Helios Warehousing LLC,Growth,Wholesale,North America,2024-04-01,1625.35,REP-02,Marcus Chen,24
+ACC-0448,Cobalt Trade Ltd.,Enterprise,E-Commerce,APAC,2024-08-01,11175.11,REP-04,David Alvarez,24
+ACC-0449,Cobalt Cloud Corp.,Enterprise,E-Commerce,North America,2024-05-01,6303.55,REP-11,Amara Okafor,12
+ACC-0450,Catalyst Cloud Corp.,Starter,Logistics & EXIM,APAC,2024-04-01,355.61,REP-07,Sophia Patel,1
+ACC-0451,Vanguard Fulfillment Group,Growth,SaaS,APAC,2024-06-01,1960.0,REP-03,Priya Nair,12
+ACC-0452,Quantum Warehousing Ltd.,Starter,E-Commerce,North America,2024-01-01,429.97,REP-03,Priya Nair,12
+ACC-0453,Beacon Analytics Corp.,Starter,Wholesale,Europe,2024-01-01,398.13,REP-10,Ethan Morales,1
+ACC-0454,Anchor Logistics Corp.,Starter,Wholesale,APAC,2024-01-01,645.34,REP-11,Amara Okafor,12
+ACC-0455,Cobalt Maritime LLC,Enterprise,Manufacturing,APAC,2024-02-01,6915.26,REP-05,Hannah Brooks,24
+ACC-0456,Solstice Freight Group,Enterprise,Logistics & EXIM,APAC,2024-03-01,6586.22,REP-06,Liam O'Connor,12
+ACC-0457,Redwood Warehousing Group,Growth,Logistics & EXIM,Europe,2024-01-01,2675.71,REP-10,Ethan Morales,12
+ACC-0458,Pacific Dynamics Ltd.,Growth,Manufacturing,North America,2024-01-01,2051.43,REP-03,Priya Nair,12
+ACC-0459,Redwood Freight Ltd.,Growth,Wholesale,APAC,2024-01-01,1568.94,REP-03,Priya Nair,1
+ACC-0460,Helios Manufacturing Inc.,Growth,Manufacturing,Europe,2024-01-01,1896.03,REP-10,Ethan Morales,24
+ACC-0461,Meridian Analytics Ltd.,Growth,SaaS,Europe,2024-01-01,2430.27,REP-03,Priya Nair,12
+ACC-0462,Apex Warehousing Group,Starter,E-Commerce,North America,2024-01-01,269.46,REP-10,Ethan Morales,12
+ACC-0463,Solstice Distribution Group,Starter,Logistics & EXIM,Europe,2024-01-01,296.13,REP-06,Liam O'Connor,1
+ACC-0464,Cobalt Analytics Inc.,Starter,Manufacturing,North America,2024-01-01,625.98,REP-12,Lucas Novak,1
+ACC-0465,Harbor Warehousing LLC,Enterprise,E-Commerce,Europe,2024-01-01,6745.59,REP-01,Elena Rostova,12
+ACC-0466,Redwood Port Corp.,Growth,E-Commerce,North America,2024-02-01,1249.56,REP-12,Lucas Novak,12
+ACC-0467,Anchor Cloud LLC,Enterprise,Manufacturing,Europe,2024-01-01,11125.09,REP-03,Priya Nair,12
+ACC-0468,Solstice Distribution Ltd.,Starter,Logistics & EXIM,APAC,2024-01-01,537.03,REP-01,Elena Rostova,12
+ACC-0469,Kestrel Ventures Corp.,Growth,SaaS,North America,2024-02-01,1321.66,REP-09,Chloe Lindqvist,12
+ACC-0470,Northstar Supply Inc.,Starter,Logistics & EXIM,Europe,2024-01-01,415.64,REP-07,Sophia Patel,12
+ACC-0471,Delta Freightline Group,Starter,Wholesale,North America,2024-01-01,469.52,REP-11,Amara Okafor,12
+ACC-0472,Crest Logistics Ltd.,Starter,Logistics & EXIM,APAC,2024-01-01,683.8,REP-02,Marcus Chen,12
+ACC-0473,Meridian Distribution LLC,Starter,Logistics & EXIM,Europe,2024-01-01,746.12,REP-01,Elena Rostova,12
+ACC-0474,Boreal Cloud Corp.,Enterprise,E-Commerce,North America,2024-04-01,10891.34,REP-07,Sophia Patel,24
+ACC-0475,Anchor Cargo LLC,Starter,E-Commerce,North America,2024-02-01,615.13,REP-11,Amara Okafor,12
+ACC-0476,Cinder Logistics Inc.,Growth,E-Commerce,North America,2024-01-01,3069.37,REP-05,Hannah Brooks,12
+ACC-0477,Strata Freightline Ltd.,Starter,Manufacturing,North America,2024-05-01,569.14,REP-10,Ethan Morales,1
+ACC-0478,Quantum Maritime Group,Starter,Wholesale,APAC,2024-01-01,675.52,REP-11,Amara Okafor,1
+ACC-0479,Quantum Cargo LLC,Growth,E-Commerce,Europe,2024-01-01,2839.45,REP-11,Amara Okafor,12
+ACC-0480,Meridian Global Inc.,Starter,Manufacturing,North America,2024-05-01,730.94,REP-07,Sophia Patel,1
+ACC-0481,Anchor Port Group,Enterprise,Manufacturing,APAC,2024-01-01,9822.15,REP-09,Chloe Lindqvist,24
+ACC-0482,Harbor Warehousing Ltd.,Growth,Logistics & EXIM,North America,2024-05-01,3072.56,REP-07,Sophia Patel,24
+ACC-0483,Meridian Analytics LLC,Growth,E-Commerce,APAC,2024-01-01,2347.05,REP-09,Chloe Lindqvist,12
+ACC-0484,Delta Systems Corp.,Starter,Logistics & EXIM,North America,2024-01-01,333.65,REP-07,Sophia Patel,12
+ACC-0485,Harbor Global Ltd.,Starter,E-Commerce,Europe,2024-01-01,377.51,REP-07,Sophia Patel,12
+ACC-0486,Kestrel Logistics Ltd.,Enterprise,Logistics & EXIM,APAC,2024-03-01,10468.46,REP-06,Liam O'Connor,12
+ACC-0487,Catalyst Global LLC,Starter,Wholesale,North America,2024-01-01,355.6,REP-08,Noah Takahashi,1
+ACC-0488,Delta Supply Inc.,Starter,Manufacturing,Europe,2024-01-01,678.25,REP-10,Ethan Morales,1
+ACC-0489,Catalyst Cloud Ltd.,Starter,Wholesale,APAC,2024-01-01,295.07,REP-12,Lucas Novak,12
+ACC-0490,Redwood Industries Inc.,Growth,Manufacturing,North America,2024-01-01,1700.34,REP-08,Noah Takahashi,24
+ACC-0491,Apex Fulfillment Group,Growth,Logistics & EXIM,North America,2024-01-01,1819.14,REP-02,Marcus Chen,12
+ACC-0492,Meridian Warehousing Group,Growth,SaaS,Europe,2024-01-01,1369.72,REP-08,Noah Takahashi,12
+ACC-0493,Anchor Industries LLC,Growth,E-Commerce,North America,2024-01-01,2101.48,REP-04,David Alvarez,12
+ACC-0494,Cinder Fulfillment Group,Starter,SaaS,North America,2024-01-01,482.3,REP-01,Elena Rostova,1
+ACC-0495,Quantum Logistics Inc.,Enterprise,Manufacturing,North America,2024-01-01,6462.41,REP-01,Elena Rostova,12
+ACC-0496,Cinder Cargo Ltd.,Starter,E-Commerce,Europe,2024-01-01,713.92,REP-08,Noah Takahashi,1
+ACC-0497,Pacific Global LLC,Growth,SaaS,North America,2024-05-01,3176.35,REP-12,Lucas Novak,12
+ACC-0498,Vertex Ventures Inc.,Starter,E-Commerce,North America,2024-01-01,294.2,REP-07,Sophia Patel,1
+ACC-0499,Helios Dynamics Inc.,Enterprise,Manufacturing,APAC,2024-02-01,4938.11,REP-06,Liam O'Connor,24
+ACC-0500,Northstar Industries Ltd.,Starter,E-Commerce,Europe,2024-01-01,506.28,REP-02,Marcus Chen,1
