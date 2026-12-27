@@ -5,6 +5,7 @@
 ![XGBoost + SHAP](https://img.shields.io/badge/ML-XGBoost_%2B_SHAP-0D9488)
 ![Streamlit](https://img.shields.io/badge/App-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit_Cloud-0D9488?logo=streamlit&logoColor=white)](https://b2b-revops-churn-intelligence.streamlit.app)
+[![Tableau Public](https://img.shields.io/badge/Dashboard-Tableau_Public-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/agnishwar.mandal/viz/StratosB2BB2BRevOpsChurnSalesIntelligence/StratosB2BRevOpsCommandCenter)
 ![CI/CD](https://img.shields.io/github/actions/workflow/status/agnishwarmandal/b2b-revops-churn-intelligence/revops_ci.yml?branch=main&label=CI%20Pipeline)
 ![Cost](https://img.shields.io/badge/Stack_Cost-%240_Strict-16A34A)
 
@@ -12,7 +13,7 @@ An end-to-end **$0 open-source** Revenue Operations Analytics, Explainable Churn
 
 > **Live Deployments & Deliverables**
 > - **Live 5-Tab Streamlit Executive Hub:** [https://b2b-revops-churn-intelligence.streamlit.app](https://b2b-revops-churn-intelligence.streamlit.app)
-> - **Tableau Public BI Kit:** [Tableau Public Build Guide](tableau/tableau_build_guide.md) & [9 Pre-Cleaned Flat CSVs](tableau/data/)
+> - **Live Tableau Public Dashboard:** [StratosB2B RevOps Command Center](https://public.tableau.com/app/profile/agnishwar.mandal/viz/StratosB2BB2BRevOpsChurnSalesIntelligence/StratosB2BRevOpsCommandCenter) *(built from [Tableau Build Guide](tableau/tableau_build_guide.md) & [9 Pre-Cleaned Flat CSVs](tableau/data/))*
 > - **Boardroom Deck & Governance:** [6-Slide Executive Deck PDF](reports/revops_executive_deck.pdf) & [Full Enterprise BA Artifact Pack](ba_artifacts/)
 
 ---
@@ -53,6 +54,11 @@ Trained strictly on past months (`2024-03..2025-06`) and evaluated on a disjoint
 Parsed deterministically offline via `BeautifulSoup4` from `4` archived HTML5 pricing snapshots (`Bitrix24`, `HubSpot`, `Pipedrive`, `Zoho CRM Plus`) benchmarked against *StratosB2B Solutions*.
 
 ![Competitive Positioning Matrix](docs/assets/competitive_positioning.png)
+
+### 5. Tableau Public Executive Dashboard (Interactive Live Viz)
+Published live 4-sheet **1400 × 900** command center uniting the **Bitrix24 Funnel & Bottleneck**, **RFM ARR Concentration Treemap**, **Cohort NRR % Heatmap (`M0–M12`)**, and **12-AE Rep Performance Scorecard** with interactive `Segment` filtering and stage highlighting. Click the preview below to explore live on Tableau Public.
+
+[![StratosB2B Tableau Public Executive Dashboard](docs/assets/tableau_dashboard.png)](https://public.tableau.com/app/profile/agnishwar.mandal/viz/StratosB2BB2BRevOpsChurnSalesIntelligence/StratosB2BRevOpsCommandCenter)
 
 ---
 
