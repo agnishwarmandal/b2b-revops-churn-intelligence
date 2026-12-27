@@ -4,12 +4,16 @@
 ![DuckDB](https://img.shields.io/badge/SQL-DuckDB_1.5-FFF000?logo=duckdb&logoColor=black)
 ![XGBoost + SHAP](https://img.shields.io/badge/ML-XGBoost_%2B_SHAP-0D9488)
 ![Streamlit](https://img.shields.io/badge/App-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit_Cloud-0D9488?logo=streamlit&logoColor=white)](https://b2b-revops-churn-intelligence.streamlit.app)
 ![CI/CD](https://img.shields.io/github/actions/workflow/status/agnishwarmandal/b2b-revops-churn-intelligence/revops_ci.yml?branch=main&label=CI%20Pipeline)
 ![Cost](https://img.shields.io/badge/Stack_Cost-%240_Strict-16A34A)
 
-An end-to-end **\$0 open-source** Revenue Operations Analytics, Explainable Churn ML, Competitive Intelligence, and Enterprise Business Analysis platform built for the synthetic mid-market SaaS case study ***StratosB2B Solutions*** (`500` accounts · `2,400` Bitrix24-style CRM deals · `9,325` MRR/usage rows across `2024-01-01` → `2025-12-01` · `6,197` support tickets · `seed=42`).
+An end-to-end **$0 open-source** Revenue Operations Analytics, Explainable Churn ML, Competitive Intelligence, and Enterprise Business Analysis platform built for the synthetic mid-market SaaS case study ***StratosB2B Solutions*** (`500` accounts · `2,400` Bitrix24-style CRM deals · `9,325` MRR/usage rows across `2024-01-01` → `2025-12-01` · `6,197` support tickets · `seed=42`).
 
-> **Live Deployments:** Streamlit Community Cloud & Tableau Public URLs will be added here upon publishing. Full pre-built [6-Slide Executive Deck PDF](reports/revops_executive_deck.pdf) and [Tableau Public CSV Kit](tableau/data/) are included directly in this repository.
+> **Live Deployments & Deliverables**
+> - **Live 5-Tab Streamlit Executive Hub:** [https://b2b-revops-churn-intelligence.streamlit.app](https://b2b-revops-churn-intelligence.streamlit.app)
+> - **Tableau Public BI Kit:** [Tableau Public Build Guide](tableau/tableau_build_guide.md) & [9 Pre-Cleaned Flat CSVs](tableau/data/)
+> - **Boardroom Deck & Governance:** [6-Slide Executive Deck PDF](reports/revops_executive_deck.pdf) & [Full Enterprise BA Artifact Pack](ba_artifacts/)
 
 ---
 

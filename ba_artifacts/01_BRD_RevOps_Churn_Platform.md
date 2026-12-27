@@ -22,7 +22,7 @@ While portfolio-level trailing 12-month (TTM) Net Revenue Retention appears heal
 3. **Silent High-Value Churn:** Customer Success discovers cancellation risk only after notice arrives, yet accounts with `>= 2` SLA breaches in 60 days, a `>= 25%` MoM usage drop, or NPS `<= 6` churn at **`16.7%` vs. `1.5%` (`11.10×` risk ratio)**. Our leakage-free **XGBoost** model flags **`22` Critical accounts** (`>= 60%` 60-day churn risk) representing **`$1,271,528` active ARR** and **`$945,464` expected ARR at risk**.
 4. **AE Execution Dispersion & Reactive Discounting:** Across 12 Account Executives, **top-quartile win rate (`26.1%`)** exceeds **bottom-quartile (`3.1%`) by `22.9` percentage points**, while reps lack structured competitive feature/pricing battlecards against Bitrix24, HubSpot, Pipedrive, and Zoho CRM Plus.
 
-This BRD governs delivery of a **\$0 open-source RevOps, Explainable Churn ML, Competitive Intelligence & Governance Platform** to close these gaps with full auditability (`FR → US → UAT`).
+This BRD governs delivery of a **$0 open-source RevOps, Explainable Churn ML, Competitive Intelligence & Governance Platform** to close these gaps with full auditability (`FR → US → UAT`).
 
 ---
 
@@ -135,7 +135,7 @@ Grounded in the verified `2025-12-01` portfolio (`$18,373,456` active ARR, `$1,0
 | **Proposal→Negotiation Lift (`+6` to `+12 pp` on `$1.03M` weighted / annual flow)** | `+$180,000` | `+$360,000` | `+$540,000` |
 | **Gross Annual ARR Protected / Added** | **`$397,687`** | **`$686,531`** | **`$975,374`** |
 | **Less: CSM Outreach Cost (`26 accts × $450 × 4 qtrs`)** | `($46,800)` | `($46,800)` | `($46,800)` |
-| **Less: Internal Analytics & Workflow Config (1-time, \$0 licenses)** | `($65,000)` | `($65,000)` | `($65,000)` |
+| **Less: Internal Analytics & Workflow Config (1-time, $0 licenses)** | `($65,000)` | `($65,000)` | `($65,000)` |
 | **Net 12-Month Financial Benefit** | **`$285,887`** | **`$574,731`** | **`$863,574`** |
 | **12-Month ROI Multiple (vs. `$111.8K` total cost)** | **`2.6×`** | **`5.1×`** | **`7.7×`** |
 

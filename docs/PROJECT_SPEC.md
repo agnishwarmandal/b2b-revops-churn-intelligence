@@ -5,7 +5,7 @@
 | Metadata | Value |
 | :--- | :--- |
 | **Target Roles** | Business Analyst (BA) · Data Analyst (DA) · BI / RevOps Analyst |
-| **Cost Constraint** | **\$0 Strict** (100% open-source & free-tier cloud stack) |
+| **Cost Constraint** | **$0 Strict** (100% open-source & free-tier cloud stack) |
 | **Data Horizon & Anchor** | 24 monthly periods (`2024-01-01` to `2025-12-01`), strictly anchored to `MAX(billing_month) = 2025-12-01` |
 | **Determinism Seed** | `np.random.default_rng(42)` — byte-identical MD5 outputs across runs |
 | **Runtime** | Python **3.12** (`.venv` via `runtime.txt = 3.12`) |
@@ -42,7 +42,7 @@
 
 ### Solution Overview
 
-An end-to-end **\$0 free-stack** RevOps Analytics, Explainable ML, and Business Analysis platform comprising:
+An end-to-end **$0 free-stack** RevOps Analytics, Explainable ML, and Business Analysis platform comprising:
 
 - **Deterministic 24-Month Dataset** (`seed=42`, anchored to `2025-12-01`) with **6 programmatically audited RevOps signals**.
 - **Embedded DuckDB Analytical SQL Layer** (`sql/revops_views.sql`) delivering **5 production views** exported to Parquet and Tableau Public CSVs.
@@ -168,7 +168,7 @@ b2b-revops-churn-intelligence/
 | **Stage Conversion %** | `reached_next_stage / NULLIF(reached_current_stage, 0)` | Funnel strictly monotonic (`Lead >= MQL >= SQL >= Proposal >= Negotiation >= Closed Won`). |
 | **Win Rate** | `closed_won / NULLIF(closed_won + closed_lost, 0)` | Excludes open/in-progress deals from denominator. |
 | **Top-Decile Lift** | `churn_rate_top_10pct / NULLIF(overall_churn_rate, 0)` | Measures targeting precision of CSM save outreach. |
-| **Expected Retention ROI (\$)** | `SUM(targeted_arr * churn_prob * save_rate) - (n_targeted * outreach_cost_usd)` | Defaults: `save_rate = 0.30`, `outreach_cost_usd = 450.0` (adjustable in Streamlit). |
+| **Expected Retention ROI ($)** | `SUM(targeted_arr * churn_prob * save_rate) - (n_targeted * outreach_cost_usd)` | Defaults: `save_rate = 0.30`, `outreach_cost_usd = 450.0` (adjustable in Streamlit). |
 
 ---
 

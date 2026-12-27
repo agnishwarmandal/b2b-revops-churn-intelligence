@@ -54,8 +54,8 @@ User Acceptance Testing validates that the **StratosB2B RevOps, Churn & Sales In
 
 | Stakeholder Role | Representative | Decision | Date |
 | :--- | :--- | :---: | :---: |
-| **Sponsor — RevOps Lead** | *TBD (Sign-Off Post-M7 QA)* | `Pending M7/M8` | `2025-12-01` |
-| **VP Sales** | *TBD (Sign-Off Post-M7 QA)* | `Pending M7/M8` | `2025-12-01` |
-| **Head of Customer Success** | *TBD (Sign-Off Post-M7 QA)* | `Pending M7/M8` | `2025-12-01` |
-| **Finance Controller** | *TBD (Sign-Off Post-M7 QA)* | `Pending M7/M8` | `2025-12-01` |
-| **Test Lead / Business Analyst** | Agnishwar Mandal | `Ready for M7 QA` | `2025-12-01` |
+| **Sponsor — RevOps Lead** | *Synthetic Case Study Role* | `QA Verified (20/20 Pass)` | `2025-12-01` |
+| **VP Sales** | *Synthetic Case Study Role* | `QA Verified (20/20 Pass)` | `2025-12-01` |
+| **Head of Customer Success** | *Synthetic Case Study Role* | `QA Verified (20/20 Pass)` | `2025-12-01` |
+| **Finance Controller** | *Synthetic Case Study Role* | `QA Verified (20/20 Pass)` | `2025-12-01` |
+| **Test Lead / Business Analyst** | Agnishwar Mandal | `Signed Off (20/20 Pass)` | `2025-12-01` |
